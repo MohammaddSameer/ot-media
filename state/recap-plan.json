@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-12",
+ "intro": {
+  "say": "Today's K-pop updates. Five stories you need to know.",
+  "show": "Today's *K-pop* updates. Five stories you need to know."
+ },
+ "end": {
+  "say": "Which story surprised you most? Tell us in the comments.",
+  "show": "Which story *surprised* you most? Tell us in the comments."
+ },
+ "stories": [
+  {
+   "key": "newjeans",
+   "label": "NEWJEANS",
+   "tag": "DRAMA",
+   "score": 18,
+   "post_id": "2026-12-12-newjeans-ador-aespa-hearing",
+   "say": "First, the NewJeans court fight. At the eighth hearing, ADOR's lawyer pointed to aespa, saying the group got even bigger after its producer was replaced. Min Hee-jin's side says her creative vision was irreplaceable. A report on ADOR's losses is due at the end of December. The next hearing is January fourteenth.",
+   "show": "First, the *NewJeans* court fight. At the eighth hearing, ADOR's lawyer pointed to *aespa*, saying the group got even bigger after its producer was replaced. Min Hee-jin's side says her creative vision was *irreplaceable*. A report on ADOR's losses is due at the end of December. Next hearing: *January 14*.",
+   "queries": [
+    "NewJeans Min Hee-jin ADOR 재판 변론",
+    "뉴진스 민희진 어도어 8차 변론기일",
+    "NewJeans Min Hee-jin court hearing aespa"
+   ],
+   "urls": []
+  },
+  {
+   "key": "iu",
+   "label": "IU",
+   "tag": "",
+   "score": 19,
+   "post_id": "2026-12-12-iu-unknown-person-date",
+   "say": "IU went live on Instagram without saying a word, and played instrumental previews of new music. Her agency then confirmed the release: Unknown Person, January fourth, at six P M Korean time.",
+   "show": "*IU* went live on Instagram without saying a word, and played instrumental previews of new music. Her agency then confirmed it: *Unknown Person*, January 4, 6 PM KST.",
+   "queries": [
+    "아이유 인스타 라이브 Unknown Person",
+    "IU Unknown Person Instagram live preview",
+    "아이유 Unknown Person 2027.01.04"
+   ],
+   "urls": []
+  },
+  {
+   "key": "jackson",
+   "label": "JACKSON WANG",
+   "tag": "",
+   "score": 17,
+   "post_id": "2026-12-12-jackson-wang-chengdu-cancelled",
+   "say": "Jackson Wang's Chengdu concert was cancelled on the day. His team says he felt suddenly unwell after rehearsal, and he is staying in hospital for observation. Tickets will be fully refunded.",
+   "show": "*Jackson Wang's* Chengdu concert was cancelled on the day. His team says he felt suddenly unwell after rehearsal, and he is staying in hospital for observation. Tickets will be *fully refunded*.",
+   "queries": [
+    "王嘉尔 成都 演唱会 取消",
+    "Jackson Wang Chengdu concert cancelled",
+    "잭슨 왕 청두 콘서트 취소"
+   ],
+   "urls": []
+  },
+  {
+   "key": "exokase",
+   "label": "EXO-KASE",
+   "tag": "",
+   "score": 17,
+   "post_id": "",
+   "say": "EXO-KASE, the duo of Kai and Sehun, won their first ever music show trophy with Waking Up The City, on Music Bank.",
+   "show": "*EXO-KASE*, Kai and Sehun, won their *first ever* music show trophy with Waking Up The City, on Music Bank.",
+   "queries": [
+    "EXO-KASE Waking Up The City Music Bank 1위",
+    "엑소 카이 세훈 뮤직뱅크 1위 앵콜",
+    "EXO-KASE first win"
+   ],
+   "urls": []
+  },
+  {
+   "key": "bts",
+   "label": "BTS",
+   "tag": "",
+   "score": 15,
+   "post_id": "",
+   "say": "And in Kuala Lumpur, BTS opened their Malaysia shows. Fan trackers report the two surprise songs were Look Here and Attack on Bangtan, two old favorites from 2013 and 2014.",
+   "show": "And in Kuala Lumpur, *BTS* opened their Malaysia shows. Fan trackers report the two surprise songs were *Look Here* and *Attack on Bangtan*, two old favorites.",
+   "queries": [
+    "BTS Kuala Lumpur concert Look Here",
+    "방탄소년단 쿠알라룸푸르 콘서트",
+    "BTS Malaysia Bukit Jalil concert"
+   ],
+   "urls": []
+  }
+ ],
+ "created": "2026-12-12T19:31-05:00"
+}
