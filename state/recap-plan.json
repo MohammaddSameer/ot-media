@@ -1,89 +1,83 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-15",
  "intro": {
-  "say": "Today's K-pop updates. Five stories you need to know.",
-  "show": "Today's *K-pop* updates. Five stories you need to know."
+  "say": "Today's K-pop updates. Five stories you need to know, starting with a warning from Lisa's agency.",
+  "show": "Today's K-pop updates. *Five stories* you need to know, starting with a warning from Lisa's agency."
  },
  "end": {
-  "say": "Which story surprised you most? Tell us in the comments.",
-  "show": "Which story *surprised* you most? Tell us in the comments."
+  "say": "That's the news for today. Which story surprised you most? Tell us in the comments, and follow for tomorrow's update.",
+  "show": "That's the news for today. Which story *surprised you most?* Tell us in the comments, and follow for tomorrow's update."
  },
  "stories": [
   {
-   "key": "newjeans",
-   "label": "NEWJEANS",
+   "key": "lisa-lloud",
+   "label": "LISA",
    "tag": "DRAMA",
-   "score": 18,
-   "post_id": "2026-12-12-newjeans-ador-aespa-hearing",
-   "say": "First, the NewJeans court fight. At the eighth hearing, ADOR's lawyer pointed to aespa, saying the group got even bigger after its producer was replaced. Min Hee-jin's side says her creative vision was irreplaceable. A report on ADOR's losses is due at the end of December. The next hearing is January fourteenth.",
-   "show": "First, the *NewJeans* court fight. At the eighth hearing, ADOR's lawyer pointed to *aespa*, saying the group got even bigger after its producer was replaced. Min Hee-jin's side says her creative vision was *irreplaceable*. A report on ADOR's losses is due at the end of December. Next hearing: *January 14*.",
+   "score": 19,
+   "post_id": "2026-12-15-lisa-lloud-legal-warning",
+   "say": "First, Lisa's agency LLOUD has warned it will take legal action against people creating and spreading malicious content targeting her and her family. The agency says it will pursue all appropriate measures.",
+   "show": "First, Lisa's agency LLOUD has warned it will take *legal action* against people creating and spreading malicious content targeting her and her family. The agency says it will pursue all appropriate measures.",
    "queries": [
-    "NewJeans Min Hee-jin ADOR 재판 변론",
-    "뉴진스 민희진 어도어 8차 변론기일",
-    "NewJeans Min Hee-jin court hearing aespa"
-   ],
-   "urls": []
+    "Lisa LLOUD legal action malicious posts",
+    "리사 엘라우드 악플 법적대응",
+    "Lisa BLACKPINK latest"
+   ]
   },
   {
-   "key": "iu",
+   "key": "iu-tour",
    "label": "IU",
    "tag": "",
+   "score": 23,
+   "post_id": "2026-12-15-iu-known-person-tour",
+   "say": "IU is releasing her sixth studio album, Unknown Person, on January fourth, her first full album in almost six years. Her world tour, A Known Person, kicks off next month in Bangkok.",
+   "show": "IU is releasing her sixth studio album, *Unknown Person*, on January fourth, her first full album in almost six years. Her world tour, A Known Person, kicks off next month in *Bangkok.*",
+   "queries": [
+    "IU Unknown Person album teaser",
+    "아이유 모르는 사람 앨범 티저",
+    "IU A Known Person tour"
+   ]
+  },
+  {
+   "key": "ditto",
+   "label": "NEWJEANS",
+   "tag": "",
    "score": 19,
-   "post_id": "2026-12-12-iu-unknown-person-date",
-   "say": "IU went live on Instagram without saying a word, and played instrumental previews of new music. Her agency then confirmed the release: Unknown Person, January fourth, at six P M Korean time.",
-   "show": "*IU* went live on Instagram without saying a word, and played instrumental previews of new music. Her agency then confirmed it: *Unknown Person*, January 4, 6 PM KST.",
+   "post_id": "2026-12-15-newjeans-ditto-1b",
+   "say": "NewJeans' Ditto has passed one billion streams on Spotify, according to their agency ADOR. It is the group's second song in the Billions Club.",
+   "show": "NewJeans' *Ditto* has passed one billion streams on Spotify, according to their agency ADOR. It is the group's second song in the *Billions Club.*",
    "queries": [
-    "아이유 인스타 라이브 Unknown Person",
-    "IU Unknown Person Instagram live preview",
-    "아이유 Unknown Person 2027.01.04"
-   ],
-   "urls": []
+    "NewJeans Ditto stage",
+    "뉴진스 Ditto 10억 스트리밍",
+    "NewJeans Ditto MV"
+   ]
   },
   {
-   "key": "jackson",
-   "label": "JACKSON WANG",
+   "key": "enhypen",
+   "label": "ENHYPEN",
    "tag": "",
-   "score": 17,
-   "post_id": "2026-12-12-jackson-wang-chengdu-cancelled",
-   "say": "Jackson Wang's Chengdu concert was cancelled on the day. His team says he felt suddenly unwell after rehearsal, and he is staying in hospital for observation. Tickets will be fully refunded.",
-   "show": "*Jackson Wang's* Chengdu concert was cancelled on the day. His team says he felt suddenly unwell after rehearsal, and he is staying in hospital for observation. Tickets will be *fully refunded*.",
+   "score": 19,
+   "post_id": "2026-12-15-enhypen-hot100-debut",
+   "say": "ENHYPEN just entered the Billboard Hot 100 for the first time. I Want You debuted at number ninety three, making them only the fourth K-pop boy group ever on the chart.",
+   "show": "ENHYPEN just entered the *Billboard Hot 100* for the first time. I Want You debuted at *number ninety three,* making them only the fourth K-pop boy group ever on the chart.",
    "queries": [
-    "王嘉尔 成都 演唱会 取消",
-    "Jackson Wang Chengdu concert cancelled",
-    "잭슨 왕 청두 콘서트 취소"
-   ],
-   "urls": []
+    "ENHYPEN I Want You performance",
+    "엔하이픈 I Want You 무대",
+    "ENHYPEN Billboard Hot 100"
+   ]
   },
   {
-   "key": "exokase",
-   "label": "EXO-KASE",
-   "tag": "",
-   "score": 17,
-   "post_id": "",
-   "say": "EXO-KASE, the duo of Kai and Sehun, won their first ever music show trophy with Waking Up The City, on Music Bank.",
-   "show": "*EXO-KASE*, Kai and Sehun, won their *first ever* music show trophy with Waking Up The City, on Music Bank.",
+   "key": "gd-robots",
+   "label": "G-DRAGON",
+   "tag": "DEBATE",
+   "score": 16,
+   "say": "And G-Dragon's agency, Galaxy Corporation, plans to debut a three member robot idol group next year. Its CEO says robots could hold a thousand performances a year, and fans are divided.",
+   "show": "And G-Dragon's agency, Galaxy Corporation, plans to debut a *three member robot idol group* next year. Its CEO says robots could hold a thousand performances a year, and fans are *divided.*",
    "queries": [
-    "EXO-KASE Waking Up The City Music Bank 1위",
-    "엑소 카이 세훈 뮤직뱅크 1위 앵콜",
-    "EXO-KASE first win"
-   ],
-   "urls": []
-  },
-  {
-   "key": "bts",
-   "label": "BTS",
-   "tag": "",
-   "score": 15,
-   "post_id": "",
-   "say": "And in Kuala Lumpur, BTS opened their Malaysia shows. Fan trackers report the two surprise songs were Look Here and Attack on Bangtan, two old favorites from 2013 and 2014.",
-   "show": "And in Kuala Lumpur, *BTS* opened their Malaysia shows. Fan trackers report the two surprise songs were *Look Here* and *Attack on Bangtan*, two old favorites.",
-   "queries": [
-    "BTS Kuala Lumpur concert Look Here",
-    "방탄소년단 쿠알라룸푸르 콘서트",
-    "BTS Malaysia Bukit Jalil concert"
-   ],
-   "urls": []
+    "갤럭시코퍼레이션 로봇 아이돌",
+    "Galaxy Corporation robot idol group",
+    "G-Dragon Galaxy Robot Park"
+   ]
   }
  ],
- "created": "2026-12-12T19:31-05:00"
+ "created": "2026-12-15T19:27-05:00"
 }
