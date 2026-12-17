@@ -1,83 +1,73 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "intro": {
-  "say": "Today's K-pop updates. Five stories you need to know, starting with a warning from Lisa's agency.",
-  "show": "Today's K-pop updates. *Five stories* you need to know, starting with a warning from Lisa's agency."
+  "say": "Today's K-pop updates. Four stories you need to know.",
+  "show": "Today's *K-pop* updates. Four stories you need to know."
  },
  "end": {
   "say": "That's the news for today. Which story surprised you most? Tell us in the comments, and follow for tomorrow's update.",
-  "show": "That's the news for today. Which story *surprised you most?* Tell us in the comments, and follow for tomorrow's update."
+  "show": "Which story *surprised* you most? Tell us in the comments."
  },
  "stories": [
   {
-   "key": "lisa-lloud",
-   "label": "LISA",
+   "key": "idle-ai",
+   "label": "I-DLE",
    "tag": "DRAMA",
-   "score": 19,
-   "post_id": "2026-12-15-lisa-lloud-legal-warning",
-   "say": "First, Lisa's agency LLOUD has warned it will take legal action against people creating and spreading malicious content targeting her and her family. The agency says it will pursue all appropriate measures.",
-   "show": "First, Lisa's agency LLOUD has warned it will take *legal action* against people creating and spreading malicious content targeting her and her family. The agency says it will pursue all appropriate measures.",
+   "score": 18,
+   "post_id": "2026-12-16-idle-cube-ai-fakes",
+   "say": "First, i-dle's agency is going after fake AI images. Cube Entertainment says fabricated pictures of the members, made to look real, may count as defamation. It's collecting evidence now and warns of civil and criminal legal action.",
+   "show": "i-dle's agency is going after *fake AI images*. Cube warns of *civil and criminal* legal action.",
    "queries": [
-    "Lisa LLOUD legal action malicious posts",
-    "리사 엘라우드 악플 법적대응",
-    "Lisa BLACKPINK latest"
-   ]
+    "i-dle CUBE AI fake images legal action",
+    "아이들 큐브 AI 허위 이미지 법적 대응",
+    "i-dle Shuhua Soyeon Miyeon Minnie Yuqi 2026"
+   ],
+   "urls": []
   },
   {
-   "key": "iu-tour",
-   "label": "IU",
-   "tag": "",
-   "score": 23,
-   "post_id": "2026-12-15-iu-known-person-tour",
-   "say": "IU is releasing her sixth studio album, Unknown Person, on January fourth, her first full album in almost six years. Her world tour, A Known Person, kicks off next month in Bangkok.",
-   "show": "IU is releasing her sixth studio album, *Unknown Person*, on January fourth, her first full album in almost six years. Her world tour, A Known Person, kicks off next month in *Bangkok.*",
-   "queries": [
-    "IU Unknown Person album teaser",
-    "아이유 모르는 사람 앨범 티저",
-    "IU A Known Person tour"
-   ]
-  },
-  {
-   "key": "ditto",
-   "label": "NEWJEANS",
+   "key": "felix",
+   "label": "STRAY KIDS",
    "tag": "",
    "score": 19,
-   "post_id": "2026-12-15-newjeans-ditto-1b",
-   "say": "NewJeans' Ditto has passed one billion streams on Spotify, according to their agency ADOR. It is the group's second song in the Billions Club.",
-   "show": "NewJeans' *Ditto* has passed one billion streams on Spotify, according to their agency ADOR. It is the group's second song in the *Billions Club.*",
+   "post_id": "2026-12-16-felix-hanbok-wave",
+   "say": "Next, Stray Kids' Felix is the face of Korea's twenty twenty-six Hanbok Wave campaign. His hanbok photo series is on billboards in Seoul, New York, Paris, Milan, Tokyo, Jakarta and Rio de Janeiro.",
+   "show": "Felix is the face of *Hanbok Wave* 2026. Billboards in *New York, Paris, Milan, Tokyo* and more.",
    "queries": [
-    "NewJeans Ditto stage",
-    "뉴진스 Ditto 10억 스트리밍",
-    "NewJeans Ditto MV"
-   ]
+    "Felix Stray Kids Hanbok Wave billboard",
+    "필릭스 한복 물결 전광판",
+    "Felix Stray Kids hanbok 2026"
+   ],
+   "urls": []
   },
   {
-   "key": "enhypen",
-   "label": "ENHYPEN",
+   "key": "tws",
+   "label": "TWS",
    "tag": "",
-   "score": 19,
-   "post_id": "2026-12-15-enhypen-hot100-debut",
-   "say": "ENHYPEN just entered the Billboard Hot 100 for the first time. I Want You debuted at number ninety three, making them only the fourth K-pop boy group ever on the chart.",
-   "show": "ENHYPEN just entered the *Billboard Hot 100* for the first time. I Want You debuted at *number ninety three,* making them only the fourth K-pop boy group ever on the chart.",
+   "score": 17,
+   "say": "Then TWS. Their male-perspective cover of BESTie's Love Options at the Music Bank Global Festival in Japan took off. It passed one point seven million views on KBS's channel in a day, and Kyungmin's glasses moment hit twenty-seven million views on X.",
+   "show": "TWS flipped *Love Options* from a male view at Music Bank Global Festival. Kyungmin's glasses moment *went huge*.",
    "queries": [
-    "ENHYPEN I Want You performance",
-    "엔하이픈 I Want You 무대",
-    "ENHYPEN Billboard Hot 100"
-   ]
+    "TWS Love Options Music Bank Global Festival Japan",
+    "투어스 러브옵션 뮤직뱅크 글로벌 페스티벌",
+    "TWS Kyungmin glasses Love Options"
+   ],
+   "urls": []
   },
   {
-   "key": "gd-robots",
-   "label": "G-DRAGON",
-   "tag": "DEBATE",
-   "score": 16,
-   "say": "And G-Dragon's agency, Galaxy Corporation, plans to debut a three member robot idol group next year. Its CEO says robots could hold a thousand performances a year, and fans are divided.",
-   "show": "And G-Dragon's agency, Galaxy Corporation, plans to debut a *three member robot idol group* next year. Its CEO says robots could hold a thousand performances a year, and fans are *divided.*",
+   "key": "jimin",
+   "label": "BTS",
+   "tag": "",
+   "score": 17,
+   "post_id": "2026-12-16-jimin-chungnam-scholarship",
+   "say": "And BTS's Jimin donated one hundred million won to students in South Chungcheong Province. The education office says it will add ninety-nine scholarship recipients next year. It's his seventh donation to a regional education office.",
+   "show": "Jimin donated *100 million won* to students in South Chungcheong. His *seventh* education-office gift.",
    "queries": [
-    "갤럭시코퍼레이션 로봇 아이돌",
-    "Galaxy Corporation robot idol group",
-    "G-Dragon Galaxy Robot Park"
-   ]
+    "BTS Jimin donation scholarship South Chungcheong",
+    "지민 충남교육청 장학금 1억",
+    "BTS Jimin 2026"
+   ],
+   "urls": []
   }
  ],
- "created": "2026-12-15T19:27-05:00"
+ "created": "2026-12-16T19:28-05:00"
 }
