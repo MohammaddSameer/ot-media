@@ -1,73 +1,94 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "intro": {
-  "say": "Today's K-pop updates. Four stories you need to know.",
-  "show": "Today's *K-pop* updates. Four stories you need to know."
+  "say": "Six K-pop stories you need today. Drama first.",
+  "show": "Six K-pop stories you need today. Drama first."
  },
  "end": {
-  "say": "That's the news for today. Which story surprised you most? Tell us in the comments, and follow for tomorrow's update.",
-  "show": "Which story *surprised* you most? Tell us in the comments."
+  "say": "Which story surprised you most?",
+  "show": "Which story surprised you most?"
  },
  "stories": [
   {
-   "key": "idle-ai",
-   "label": "I-DLE",
+   "key": "newjeans",
+   "label": "NEWJEANS",
    "tag": "DRAMA",
-   "score": 18,
-   "post_id": "2026-12-16-idle-cube-ai-fakes",
-   "say": "First, i-dle's agency is going after fake AI images. Cube Entertainment says fabricated pictures of the members, made to look real, may count as defamation. It's collecting evidence now and warns of civil and criminal legal action.",
-   "show": "i-dle's agency is going after *fake AI images*. Cube warns of *civil and criminal* legal action.",
+   "score": 17,
+   "post_id": "2026-12-17-newjeans-hybe-min-appeal",
+   "say": "At the appeal hearing, HYBE claimed Min Hee Jin promised NewJeans equity in a new agency if they ended their contract. That is HYBE's claim in court, not a proven fact.",
+   "show": "At the appeal hearing, *HYBE* claimed Min Hee Jin promised NewJeans equity in a new agency if they ended their contract. That is HYBE's claim in court, not a proven fact.",
    "queries": [
-    "i-dle CUBE AI fake images legal action",
-    "아이들 큐브 AI 허위 이미지 법적 대응",
-    "i-dle Shuhua Soyeon Miyeon Minnie Yuqi 2026"
-   ],
-   "urls": []
-  },
-  {
-   "key": "felix",
-   "label": "STRAY KIDS",
-   "tag": "",
-   "score": 19,
-   "post_id": "2026-12-16-felix-hanbok-wave",
-   "say": "Next, Stray Kids' Felix is the face of Korea's twenty twenty-six Hanbok Wave campaign. His hanbok photo series is on billboards in Seoul, New York, Paris, Milan, Tokyo, Jakarta and Rio de Janeiro.",
-   "show": "Felix is the face of *Hanbok Wave* 2026. Billboards in *New York, Paris, Milan, Tokyo* and more.",
-   "queries": [
-    "Felix Stray Kids Hanbok Wave billboard",
-    "필릭스 한복 물결 전광판",
-    "Felix Stray Kids hanbok 2026"
-   ],
-   "urls": []
+    "NewJeans Min Hee Jin appeal hearing court",
+    "뉴진스 민희진 항소심 하이브",
+    "NewJeans court Seoul appeal December 17"
+   ]
   },
   {
    "key": "tws",
    "label": "TWS",
-   "tag": "",
-   "score": 17,
-   "say": "Then TWS. Their male-perspective cover of BESTie's Love Options at the Music Bank Global Festival in Japan took off. It passed one point seven million views on KBS's channel in a day, and Kyungmin's glasses moment hit twenty-seven million views on X.",
-   "show": "TWS flipped *Love Options* from a male view at Music Bank Global Festival. Kyungmin's glasses moment *went huge*.",
+   "tag": "DEBATE",
+   "score": 19,
+   "post_id": "2026-12-17-tws-kbs-fancam-block",
+   "say": "KBS blocked a viral fancam of TWS Kyungmin performing Love Options with a copyright claim. Fans are debating whether broadcasters should take down fan footage.",
+   "show": "*KBS* blocked a viral fancam of TWS Kyungmin performing Love Options with a copyright claim. Fans are debating whether broadcasters should take down fan footage.",
    "queries": [
-    "TWS Love Options Music Bank Global Festival Japan",
-    "투어스 러브옵션 뮤직뱅크 글로벌 페스티벌",
-    "TWS Kyungmin glasses Love Options"
-   ],
-   "urls": []
+    "TWS Kyungmin Love Options fancam",
+    "TWS 경민 직캠 뮤직뱅크",
+    "TWS Kyungmin KBS Music Bank stage"
+   ]
   },
   {
-   "key": "jimin",
+   "key": "bts-dvd",
    "label": "BTS",
-   "tag": "",
+   "tag": "DEBATE",
    "score": 17,
-   "post_id": "2026-12-16-jimin-chungnam-scholarship",
-   "say": "And BTS's Jimin donated one hundred million won to students in South Chungcheong Province. The education office says it will add ninety-nine scholarship recipients next year. It's his seventh donation to a regional education office.",
-   "show": "Jimin donated *100 million won* to students in South Chungcheong. His *seventh* education-office gift.",
+   "say": "BTS announced footage from the New Jersey ARIRANG show, and fans are upset. They say the setlist is cut, there are eight versions, and it's only a digital code.",
+   "show": "*BTS* announced footage from the New Jersey ARIRANG show, and fans are upset. They say the setlist is cut, there are eight versions, and it's only a digital code.",
    "queries": [
-    "BTS Jimin donation scholarship South Chungcheong",
-    "지민 충남교육청 장학금 1억",
-    "BTS Jimin 2026"
-   ],
-   "urls": []
+    "BTS ARIRANG tour New Jersey concert",
+    "BTS MetLife Stadium ARIRANG",
+    "방탄소년단 뉴저지 콘서트"
+   ]
+  },
+  {
+   "key": "woo-seok",
+   "label": "KIM WOO SEOK",
+   "tag": "",
+   "score": 16,
+   "say": "Kim Woo Seok and Kang Na Eon have broken up after two years. His agency Blitzway confirmed it, saying, it's true that they have broken up.",
+   "show": "*Kim Woo Seok* and Kang Na Eon have broken up after two years. His agency Blitzway confirmed it, saying, it's true that they have broken up.",
+   "queries": [
+    "김우석 강나언 결별",
+    "Kim Woo Seok Kang Na Eon",
+    "Kim Woo Seok UP10TION 2026"
+   ]
+  },
+  {
+   "key": "wonyoung",
+   "label": "WONYOUNG",
+   "tag": "DEBATE",
+   "score": 15,
+   "say": "IVE Wonyoung posted a cheek to cheek selfie with actor Kim Jae Won, her Music Bank Global Festival co-host. Fans love their chemistry, but netizens are debating the post.",
+   "show": "*IVE Wonyoung* posted a cheek to cheek selfie with actor Kim Jae Won, her Music Bank Global Festival co-host. Fans love their chemistry, but netizens are debating the post.",
+   "queries": [
+    "장원영 김재원 뮤직뱅크 글로벌 페스티벌 MC",
+    "Jang Wonyoung Kim Jae Won Music Bank Global Festival",
+    "IVE Wonyoung Music Bank Japan host"
+   ]
+  },
+  {
+   "key": "dean",
+   "label": "DEAN",
+   "tag": "DRAMA",
+   "score": 14,
+   "say": "DEAN's first Instagram update in a long time is drawing backlash. Netizens accuse him of cultural appropriation over the braids he wore.",
+   "show": "*DEAN's* first Instagram update in a long time is drawing backlash. Netizens accuse him of cultural appropriation over the braids he wore.",
+   "queries": [
+    "DEAN 딘 인스타그램 근황",
+    "DEAN Korean singer 2026",
+    "딘 가수 2026 신곡"
+   ]
   }
  ],
- "created": "2026-12-16T19:28-05:00"
+ "created": "2026-12-17T19:28-05:00"
 }
