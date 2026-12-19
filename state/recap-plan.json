@@ -1,94 +1,83 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "intro": {
-  "say": "Six K-pop stories you need today. Drama first.",
-  "show": "Six K-pop stories you need today. Drama first."
+  "say": "Today's K-pop updates. Five stories you need to know.",
+  "show": "Today's *K-pop* updates. Five stories you need to know."
  },
  "end": {
-  "say": "Which story surprised you most?",
-  "show": "Which story surprised you most?"
+  "say": "Which story surprised you most? Tell us in the comments.",
+  "show": "Which story *surprised* you most? Tell us in the comments."
  },
  "stories": [
   {
-   "key": "newjeans",
+   "key": "newjeans-ador",
    "label": "NEWJEANS",
    "tag": "DRAMA",
-   "score": 17,
-   "post_id": "2026-12-17-newjeans-hybe-min-appeal",
-   "say": "At the appeal hearing, HYBE claimed Min Hee Jin promised NewJeans equity in a new agency if they ended their contract. That is HYBE's claim in court, not a proven fact.",
-   "show": "At the appeal hearing, *HYBE* claimed Min Hee Jin promised NewJeans equity in a new agency if they ended their contract. That is HYBE's claim in court, not a proven fact.",
+   "score": 18,
+   "post_id": "2026-12-18-ador-legal-action",
+   "say": "NewJeans' agency ADOR says it is taking legal action against people spreading false rumors and malicious posts about the members. It says many posters have already been identified, cases are with police, and it is working with a specialist firm to track accounts on X.",
+   "show": "NewJeans' agency ADOR says it is taking *legal action* against people spreading false rumors and malicious posts about the members. It says many posters have already been identified, cases are with police, and it is working with a specialist firm to track accounts on X.",
    "queries": [
-    "NewJeans Min Hee Jin appeal hearing court",
-    "뉴진스 민희진 항소심 하이브",
-    "NewJeans court Seoul appeal December 17"
+    "NewJeans ADOR legal action malicious posts",
+    "뉴진스 어도어 악플 법적 대응",
+    "NewJeans Hanni Minji Danielle Haerin Hyein"
    ]
   },
   {
-   "key": "tws",
-   "label": "TWS",
-   "tag": "DEBATE",
-   "score": 19,
-   "post_id": "2026-12-17-tws-kbs-fancam-block",
-   "say": "KBS blocked a viral fancam of TWS Kyungmin performing Love Options with a copyright claim. Fans are debating whether broadcasters should take down fan footage.",
-   "show": "*KBS* blocked a viral fancam of TWS Kyungmin performing Love Options with a copyright claim. Fans are debating whether broadcasters should take down fan footage.",
-   "queries": [
-    "TWS Kyungmin Love Options fancam",
-    "TWS 경민 직캠 뮤직뱅크",
-    "TWS Kyungmin KBS Music Bank stage"
-   ]
-  },
-  {
-   "key": "bts-dvd",
+   "key": "bts-singapore",
    "label": "BTS",
-   "tag": "DEBATE",
-   "score": 17,
-   "say": "BTS announced another ARIRANG tour footage release, this time the New Jersey show. Fans are criticizing it as incomplete, just like last month's London release.",
-   "show": "*BTS* announced another ARIRANG tour footage release, this time the New Jersey show. Fans are criticizing it as incomplete, just like last month's London release.",
-   "queries": [
-    "BTS ARIRANG tour New Jersey concert",
-    "BTS MetLife Stadium ARIRANG",
-    "방탄소년단 뉴저지 콘서트"
-   ]
-  },
-  {
-   "key": "woo-seok",
-   "label": "KIM WOO SEOK",
    "tag": "",
-   "score": 16,
-   "say": "Kim Woo Seok and Kang Na Eon have broken up after two years. His agency Blitzway confirmed it, saying, it's true that they have broken up.",
-   "show": "*Kim Woo Seok* and Kang Na Eon have broken up after two years. His agency Blitzway confirmed it, saying, it's true that they have broken up.",
+   "score": 18,
+   "post_id": "2026-12-18-bts-singapore-opening",
+   "say": "BTS opened four sold-out shows at Singapore's National Stadium, and fans say the whole city is feeling it.",
+   "show": "BTS opened *four sold-out shows* at Singapore's National Stadium, and fans say the whole city is feeling it.",
    "queries": [
-    "김우석 강나언 결별",
-    "Kim Woo Seok Kang Na Eon",
-    "Kim Woo Seok UP10TION 2026"
+    "BTS Singapore National Stadium concert",
+    "방탄소년단 싱가포르 콘서트",
+    "BTS Singapore Arirang tour fans"
    ]
   },
   {
-   "key": "wonyoung",
-   "label": "WONYOUNG",
-   "tag": "DEBATE",
-   "score": 15,
-   "say": "IVE Wonyoung posted a cheek to cheek selfie with actor Kim Jae Won, her Music Bank Global Festival co-host. Fans love their chemistry, but netizens are debating the post.",
-   "show": "*IVE Wonyoung* posted a cheek to cheek selfie with actor Kim Jae Won, her Music Bank Global Festival co-host. Fans love their chemistry, but netizens are debating the post.",
+   "key": "bestie-win",
+   "label": "BESTIE",
+   "tag": "",
+   "score": 18,
+   "post_id": "2026-12-18-bestie-first-win",
+   "say": "BESTie just won their first ever music show trophy, thirteen years after debut. Love Options took first place on Music Bank with 4,348 points, ahead of CORTIS and ILLIT.",
+   "show": "BESTie just won their *first ever music show trophy*, thirteen years after debut. Love Options took first place on Music Bank with 4,348 points, ahead of CORTIS and ILLIT.",
    "queries": [
-    "장원영 김재원 뮤직뱅크 글로벌 페스티벌 MC",
-    "Jang Wonyoung Kim Jae Won Music Bank Global Festival",
-    "IVE Wonyoung Music Bank Japan host"
+    "BESTie Love Options Music Bank 1st win",
+    "베스티 러브 옵션 1위 뮤직뱅크",
+    "BESTie Love Options stage"
    ]
   },
   {
-   "key": "dean",
-   "label": "DEAN",
+   "key": "album-sales",
+   "label": "ALBUM SALES",
+   "tag": "",
+   "score": 17,
+   "post_id": "2026-12-18-album-sales-100m",
+   "say": "K-pop album sales in Korea passed 100 million copies for the first time in three years, according to Circle Chart. BTS Arirang leads with nearly 4.3 million, then Stray Kids, then CORTIS.",
+   "show": "K-pop album sales in Korea passed *100 million copies* for the first time in three years, according to Circle Chart. BTS Arirang leads with nearly 4.3 million, then Stray Kids, then CORTIS.",
+   "queries": [
+    "BTS Arirang album",
+    "Stray Kids This & That album",
+    "CORTIS GREENGREEN album"
+   ]
+  },
+  {
+   "key": "mark-lee-sm",
+   "label": "MARK LEE",
    "tag": "DRAMA",
-   "score": 14,
-   "say": "DEAN's first Instagram update in a long time is drawing backlash. Netizens accuse him of cultural appropriation over the braids he wore.",
-   "show": "*DEAN's* first Instagram update in a long time is drawing backlash. Netizens accuse him of cultural appropriation over the braids he wore.",
+   "score": 13,
+   "say": "Fans are upset with SM after Mark Lee told them at his Windmill fan event that he never got to do things like birthday parties, because he never had the time. Many fans now say he was overworked.",
+   "show": "Fans are upset with SM after Mark Lee told them at his Windmill fan event that he never got to do things like *birthday parties*, because he never had the time. Many fans now say he was overworked.",
    "queries": [
-    "DEAN 딘 인스타그램 근황",
-    "DEAN Korean singer 2026",
-    "딘 가수 2026 신곡"
+    "Mark Lee Windmill fan event Lotte World",
+    "마크 윈드밀 팬이벤트 롯데월드",
+    "Mark Lee Windmill stage"
    ]
   }
  ],
- "created": "2026-12-17T19:29-05:00"
+ "created": "2026-12-18T19:28-05:00"
 }
