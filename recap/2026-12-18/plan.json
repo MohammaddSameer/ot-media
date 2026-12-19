@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-18",
+ "intro": {
+  "say": "Today's K-pop updates. Five stories you need to know.",
+  "show": "Today's *K-pop* updates. Five stories you need to know."
+ },
+ "end": {
+  "say": "Which story surprised you most? Tell us in the comments.",
+  "show": "Which story *surprised* you most? Tell us in the comments."
+ },
+ "stories": [
+  {
+   "key": "newjeans-ador",
+   "label": "NEWJEANS",
+   "tag": "DRAMA",
+   "score": 18,
+   "post_id": "2026-12-18-ador-legal-action",
+   "say": "NewJeans' agency ADOR says it is taking legal action against people spreading false rumors and malicious posts about the members. It says many posters have already been identified, cases are with police, and it is working with a specialist firm to track accounts on X.",
+   "show": "NewJeans' agency ADOR says it is taking *legal action* against people spreading false rumors and malicious posts about the members. It says many posters have already been identified, cases are with police, and it is working with a specialist firm to track accounts on X.",
+   "queries": [
+    "NewJeans ADOR legal action malicious posts",
+    "뉴진스 어도어 악플 법적 대응",
+    "NewJeans Hanni Minji Danielle Haerin Hyein"
+   ]
+  },
+  {
+   "key": "bts-singapore",
+   "label": "BTS",
+   "tag": "",
+   "score": 18,
+   "post_id": "2026-12-18-bts-singapore-opening",
+   "say": "BTS opened four sold-out shows at Singapore's National Stadium, and fans say the whole city is feeling it.",
+   "show": "BTS opened *four sold-out shows* at Singapore's National Stadium, and fans say the whole city is feeling it.",
+   "queries": [
+    "BTS Singapore National Stadium concert",
+    "방탄소년단 싱가포르 콘서트",
+    "BTS Singapore Arirang tour fans"
+   ]
+  },
+  {
+   "key": "bestie-win",
+   "label": "BESTIE",
+   "tag": "",
+   "score": 18,
+   "post_id": "2026-12-18-bestie-first-win",
+   "say": "BESTie just won their first ever music show trophy, thirteen years after debut. Love Options took first place on Music Bank with 4,348 points, ahead of CORTIS and ILLIT.",
+   "show": "BESTie just won their *first ever music show trophy*, thirteen years after debut. Love Options took first place on Music Bank with 4,348 points, ahead of CORTIS and ILLIT.",
+   "queries": [
+    "BESTie Love Options Music Bank 1st win",
+    "베스티 러브 옵션 1위 뮤직뱅크",
+    "BESTie Love Options stage"
+   ]
+  },
+  {
+   "key": "album-sales",
+   "label": "ALBUM SALES",
+   "tag": "",
+   "score": 17,
+   "post_id": "2026-12-18-album-sales-100m",
+   "say": "K-pop album sales in Korea passed 100 million copies for the first time in three years, according to Circle Chart. BTS Arirang leads with nearly 4.3 million, then Stray Kids, then CORTIS.",
+   "show": "K-pop album sales in Korea passed *100 million copies* for the first time in three years, according to Circle Chart. BTS Arirang leads with nearly 4.3 million, then Stray Kids, then CORTIS.",
+   "queries": [
+    "BTS Arirang album",
+    "Stray Kids This & That album",
+    "CORTIS GREENGREEN album"
+   ]
+  },
+  {
+   "key": "mark-lee-sm",
+   "label": "MARK LEE",
+   "tag": "DRAMA",
+   "score": 13,
+   "say": "Fans are upset with SM after Mark Lee told them at his Windmill fan event that he never got to do things like birthday parties, because he never had the time. Many fans now say he was overworked.",
+   "show": "Fans are upset with SM after Mark Lee told them at his Windmill fan event that he never got to do things like *birthday parties*, because he never had the time. Many fans now say he was overworked.",
+   "queries": [
+    "Mark Lee Windmill fan event Lotte World",
+    "마크 윈드밀 팬이벤트 롯데월드",
+    "Mark Lee Windmill stage"
+   ]
+  }
+ ],
+ "created": "2026-12-18T19:28-05:00"
+}

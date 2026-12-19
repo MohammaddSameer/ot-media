@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-17",
+ "intro": {
+  "say": "Six K-pop stories you need today. Drama first.",
+  "show": "Six K-pop stories you need today. Drama first."
+ },
+ "end": {
+  "say": "Which story surprised you most?",
+  "show": "Which story surprised you most?"
+ },
+ "stories": [
+  {
+   "key": "newjeans",
+   "label": "NEWJEANS",
+   "tag": "DRAMA",
+   "score": 17,
+   "post_id": "2026-12-17-newjeans-hybe-min-appeal",
+   "say": "At the appeal hearing, HYBE claimed Min Hee Jin promised NewJeans equity in a new agency if they ended their contract. That is HYBE's claim in court, not a proven fact.",
+   "show": "At the appeal hearing, *HYBE* claimed Min Hee Jin promised NewJeans equity in a new agency if they ended their contract. That is HYBE's claim in court, not a proven fact.",
+   "queries": [
+    "NewJeans Min Hee Jin appeal hearing court",
+    "뉴진스 민희진 항소심 하이브",
+    "NewJeans court Seoul appeal December 17"
+   ]
+  },
+  {
+   "key": "tws",
+   "label": "TWS",
+   "tag": "DEBATE",
+   "score": 19,
+   "post_id": "2026-12-17-tws-kbs-fancam-block",
+   "say": "KBS blocked a viral fancam of TWS Kyungmin performing Love Options with a copyright claim. Fans are debating whether broadcasters should take down fan footage.",
+   "show": "*KBS* blocked a viral fancam of TWS Kyungmin performing Love Options with a copyright claim. Fans are debating whether broadcasters should take down fan footage.",
+   "queries": [
+    "TWS Kyungmin Love Options fancam",
+    "TWS 경민 직캠 뮤직뱅크",
+    "TWS Kyungmin KBS Music Bank stage"
+   ]
+  },
+  {
+   "key": "bts-dvd",
+   "label": "BTS",
+   "tag": "DEBATE",
+   "score": 17,
+   "say": "BTS announced another ARIRANG tour footage release, this time the New Jersey show. Fans are criticizing it as incomplete, just like last month's London release.",
+   "show": "*BTS* announced another ARIRANG tour footage release, this time the New Jersey show. Fans are criticizing it as incomplete, just like last month's London release.",
+   "queries": [
+    "BTS ARIRANG tour New Jersey concert",
+    "BTS MetLife Stadium ARIRANG",
+    "방탄소년단 뉴저지 콘서트"
+   ]
+  },
+  {
+   "key": "woo-seok",
+   "label": "KIM WOO SEOK",
+   "tag": "",
+   "score": 16,
+   "say": "Kim Woo Seok and Kang Na Eon have broken up after two years. His agency Blitzway confirmed it, saying, it's true that they have broken up.",
+   "show": "*Kim Woo Seok* and Kang Na Eon have broken up after two years. His agency Blitzway confirmed it, saying, it's true that they have broken up.",
+   "queries": [
+    "김우석 강나언 결별",
+    "Kim Woo Seok Kang Na Eon",
+    "Kim Woo Seok UP10TION 2026"
+   ]
+  },
+  {
+   "key": "wonyoung",
+   "label": "WONYOUNG",
+   "tag": "DEBATE",
+   "score": 15,
+   "say": "IVE Wonyoung posted a cheek to cheek selfie with actor Kim Jae Won, her Music Bank Global Festival co-host. Fans love their chemistry, but netizens are debating the post.",
+   "show": "*IVE Wonyoung* posted a cheek to cheek selfie with actor Kim Jae Won, her Music Bank Global Festival co-host. Fans love their chemistry, but netizens are debating the post.",
+   "queries": [
+    "장원영 김재원 뮤직뱅크 글로벌 페스티벌 MC",
+    "Jang Wonyoung Kim Jae Won Music Bank Global Festival",
+    "IVE Wonyoung Music Bank Japan host"
+   ]
+  },
+  {
+   "key": "dean",
+   "label": "DEAN",
+   "tag": "DRAMA",
+   "score": 14,
+   "say": "DEAN's first Instagram update in a long time is drawing backlash. Netizens accuse him of cultural appropriation over the braids he wore.",
+   "show": "*DEAN's* first Instagram update in a long time is drawing backlash. Netizens accuse him of cultural appropriation over the braids he wore.",
+   "queries": [
+    "DEAN 딘 인스타그램 근황",
+    "DEAN Korean singer 2026",
+    "딘 가수 2026 신곡"
+   ]
+  }
+ ],
+ "created": "2026-12-17T19:29-05:00"
+}
