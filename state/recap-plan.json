@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "intro": {
   "say": "Today's K-pop updates. Five stories you need to know.",
   "show": "Today's *K-pop* updates. Five stories you need to know."
@@ -10,76 +10,77 @@
  },
  "stories": [
   {
-   "key": "bang-prosecutors",
-   "label": "HYBE",
-   "tag": "DRAMA",
-   "score": 18,
-   "say": "Hybe chairman Bang Si-hyuk is expected to face prosecutors before December thirtieth over alleged IPO fraud. Reports say he and Hybe's CEO will be summoned. Bang has denied any wrongdoing.",
-   "show": "Hybe chairman Bang Si-hyuk is expected to face *prosecutors* before December thirtieth over alleged IPO fraud. Reports say he and Hybe's CEO will be summoned. Bang has denied any wrongdoing.",
-   "queries": [
-    "Bang Si-hyuk prosecutors summoned HYBE",
-    "방시혁 검찰 소환",
-    "HYBE chairman Bang Si-hyuk news"
-   ]
-  },
-  {
-   "key": "gd-cover",
-   "label": "G-DRAGON",
-   "tag": "DRAMA",
-   "score": 17,
-   "post_id": "2026-12-19-gd-giiirip-cover-frustration",
-   "say": "In his MAMA behind the scenes video, G-Dragon shows the Gee-rip cover he made on his phone in under an hour, and vents his frustration at his agency's staff over the cover they picked.",
-   "show": "In his MAMA behind the scenes video, G-Dragon shows the *GiiiRIP* cover he made on his phone in under an hour, and vents his frustration at his agency's staff over the cover they picked.",
-   "queries": [
-    "G-Dragon GiiiRIP MAMA behind the scenes",
-    "지드래곤 GiiiRIP 커버 MAMA 비하인드",
-    "G-Dragon MAMA 2026 Osaka"
-   ],
-   "group": "BIGBANG"
-  },
-  {
-   "key": "bts-fanchant",
-   "label": "BTS",
-   "tag": "DEBATE",
-   "score": 10,
-   "say": "A BTS fan flying to Singapore stood up on a plane and led a fanchant. Some passengers joined in, but fans are divided over whether chanting on a flight breaks airplane etiquette.",
-   "show": "A BTS fan flying to Singapore stood up on a plane and led a *fanchant*. Some passengers joined in, but fans are divided over whether chanting on a flight breaks airplane etiquette.",
-   "queries": [
-    "BTS fan chant plane Singapore passengers",
-    "BTS fanchant on flight Bengaluru Singapore",
-    "방탄 팬 비행기 응원법"
-   ],
-   "group": "BTS"
-  },
-  {
-   "key": "bts-jacky",
-   "label": "BTS",
-   "tag": "",
-   "score": 20,
-   "post_id": "2026-12-19-bts-jacky-liang-condolence",
-   "say": "All seven BTS members shared condolences for chef Jacky Liang, who died after a New York subway attack. Their message says no life should ever be taken by senseless violence.",
-   "show": "All seven BTS members shared *condolences* for chef Jacky Liang, who died after a New York subway attack. Their message says no life should ever be taken by senseless violence.",
-   "queries": [
-    "BTS Singapore National Stadium concert",
-    "BTS Jacky Liang condolences",
-    "방탄소년단 싱가포르 콘서트"
-   ],
-   "group": "BTS"
-  },
-  {
-   "key": "lisa-wealth",
+   "key": "lisa",
    "label": "LISA",
    "tag": "",
-   "score": 13,
-   "say": "Lisa says she owns three mansions, in the US, South Korea and Bangkok, plus three Ferraris. She shared it in a preview of her upcoming appearance on the SBS show Secretary Jin.",
-   "show": "Lisa says she owns *three mansions*, in the US, South Korea and Bangkok, plus three Ferraris. She shared it in a preview of her upcoming appearance on the SBS show Secretary Jin.",
+   "score": 17,
+   "post_id": "2026-12-20-lisa-secretary-jin-homes-ferraris",
+   "say": "First, Lisa. On an S B S variety show, she was asked how many houses she owns. She said it was hard to answer, then named homes in the U S, South Korea and Thailand. She also invited two hosts to Las Vegas.",
+   "show": "First, *Lisa*. On an SBS variety show, she was asked how many houses she owns. She said it was hard to answer, then named homes in the US, South Korea and Thailand. She also invited two hosts to Las Vegas.",
    "queries": [
-    "Lisa Secretary Jin SBS",
-    "리사 스태프 진 비서진 집 페라리",
-    "Lisa BLACKPINK Lalisa"
+    "Lisa BLACKPINK Anywhere Secretaries Las Vegas Lee Seo-jin",
+    "리사 이서진 라스베이거스 비서진",
+    "Lisa Las Vegas SBS variety preview"
    ],
-   "group": "BLACKPINK"
+   "urls": []
+  },
+  {
+   "key": "bts",
+   "label": "BTS",
+   "tag": "",
+   "score": 14,
+   "say": "Next, BTS. NME put Arirang at number 34 on its 50 best albums of 2026. The critic called the March comeback seismic, and praised Hooligan and Aliens.",
+   "show": "Next, *BTS*. NME put Arirang at number 34 on its 50 best albums of 2026. The critic called the March comeback seismic, and praised Hooligan and Aliens.",
+   "queries": [
+    "BTS Arirang Hooligan stage",
+    "BTS Aliens Arirang live performance",
+    "방탄소년단 아리랑 후리건 무대"
+   ],
+   "urls": []
+  },
+  {
+   "key": "zb1",
+   "label": "ZEROBASEONE",
+   "tag": "",
+   "score": 14,
+   "say": "Zero Base One dropped a cinematic trailer for Fine Control, their seventh mini album, out January eighteenth.",
+   "show": "ZEROBASEONE dropped a cinematic trailer for *Fine Control*, their seventh mini album, out January 18.",
+   "queries": [
+    "ZEROBASEONE Fine Control trailer",
+    "제로베이스원 Fine Control F-Film",
+    "ZEROBASEONE stage performance"
+   ],
+   "urls": []
+  },
+  {
+   "key": "gd",
+   "label": "G-DRAGON",
+   "tag": "",
+   "score": 13,
+   "say": "G-Dragon is laughing about a confession from TV host Jung Hyung Don, who said he deleted G-Dragon's phone number. G-Dragon's reply to the clip: Ha, what am I going to do with this hyung?",
+   "show": "*G-Dragon* is laughing about a confession from TV host Jung Hyung Don, who said he deleted G-Dragon's phone number. G-Dragon's reply to the clip: Ha, what am I going to do with this hyung?",
+   "queries": [
+    "지드래곤 정형돈 번호 삭제",
+    "G-Dragon Jung Hyung Don deleted phone number",
+    "G-Dragon Infinite Challenge Free Road music festival"
+   ],
+   "urls": []
+  },
+  {
+   "key": "onf",
+   "label": "ONF",
+   "tag": "",
+   "score": 13,
+   "say": "Last, O N F surprised fans at midnight with a trailer for Nocturne, their tenth mini album. No release date yet.",
+   "show": "Last, *ONF* surprised fans at midnight with a trailer for Nocturne, their tenth mini album. No release date yet.",
+   "queries": [
+    "ONF NOCTURNE trailer",
+    "온앤오프 NOCTURNE 트레일러",
+    "ONF stage performance"
+   ],
+   "urls": []
   }
  ],
- "created": "2026-12-19T19:30-05:00"
+ "drama_note": "Dec 20 5:25PM: headlines.sh 24h (Koreaboo/Soompi/hellokpop), buzz.py, benchmark pages, web search; only anonymous/unconfirmed items (no idol rumor confirmed by 2+ sources, none usable per body/health/minor rules)",
+ "created": "2026-12-20T17:29-05:00"
 }
