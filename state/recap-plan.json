@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "intro": {
   "say": "Today's K-pop updates. Five stories you need to know.",
   "show": "Today's *K-pop* updates. Five stories you need to know."
@@ -10,74 +10,76 @@
  },
  "stories": [
   {
-   "key": "newjeans-ador",
-   "label": "NEWJEANS",
+   "key": "bang-prosecutors",
+   "label": "HYBE",
    "tag": "DRAMA",
    "score": 18,
-   "post_id": "2026-12-18-ador-legal-action",
-   "say": "NewJeans' agency ADOR says it is taking legal action against people spreading false rumors and malicious posts about the members. It says many posters have already been identified, cases are with police, and it is working with a specialist firm to track accounts on X.",
-   "show": "NewJeans' agency ADOR says it is taking *legal action* against people spreading false rumors and malicious posts about the members. It says many posters have already been identified, cases are with police, and it is working with a specialist firm to track accounts on X.",
+   "say": "Hybe chairman Bang Si-hyuk is expected to face prosecutors before December thirtieth over alleged IPO fraud. Reports say he and Hybe's CEO will be summoned. Bang has denied any wrongdoing.",
+   "show": "Hybe chairman Bang Si-hyuk is expected to face *prosecutors* before December thirtieth over alleged IPO fraud. Reports say he and Hybe's CEO will be summoned. Bang has denied any wrongdoing.",
    "queries": [
-    "NewJeans ADOR legal action malicious posts",
-    "뉴진스 어도어 악플 법적 대응",
-    "NewJeans Hanni Minji Danielle Haerin Hyein"
+    "Bang Si-hyuk prosecutors summoned HYBE",
+    "방시혁 검찰 소환",
+    "HYBE chairman Bang Si-hyuk news"
    ]
   },
   {
-   "key": "bts-singapore",
+   "key": "gd-cover",
+   "label": "G-DRAGON",
+   "tag": "DRAMA",
+   "score": 17,
+   "post_id": "2026-12-19-gd-giiirip-cover-frustration",
+   "say": "In his MAMA behind the scenes video, G-Dragon shows the Gee-rip cover he made on his phone in under an hour, and vents his frustration at his agency's staff over the cover they picked.",
+   "show": "In his MAMA behind the scenes video, G-Dragon shows the *GiiiRIP* cover he made on his phone in under an hour, and vents his frustration at his agency's staff over the cover they picked.",
+   "queries": [
+    "G-Dragon GiiiRIP MAMA behind the scenes",
+    "지드래곤 GiiiRIP 커버 MAMA 비하인드",
+    "G-Dragon MAMA 2026 Osaka"
+   ],
+   "group": "BIGBANG"
+  },
+  {
+   "key": "bts-fanchant",
+   "label": "BTS",
+   "tag": "DEBATE",
+   "score": 10,
+   "say": "A BTS fan flying to Singapore stood up on a plane and led a fanchant. Some passengers joined in, but fans are divided over whether chanting on a flight breaks airplane etiquette.",
+   "show": "A BTS fan flying to Singapore stood up on a plane and led a *fanchant*. Some passengers joined in, but fans are divided over whether chanting on a flight breaks airplane etiquette.",
+   "queries": [
+    "BTS fan chant plane Singapore passengers",
+    "BTS fanchant on flight Bengaluru Singapore",
+    "방탄 팬 비행기 응원법"
+   ],
+   "group": "BTS"
+  },
+  {
+   "key": "bts-jacky",
    "label": "BTS",
    "tag": "",
-   "score": 18,
-   "post_id": "2026-12-18-bts-singapore-opening",
-   "say": "BTS opened four sold-out shows at Singapore's National Stadium, and fans say the whole city is feeling it.",
-   "show": "BTS opened *four sold-out shows* at Singapore's National Stadium, and fans say the whole city is feeling it.",
+   "score": 20,
+   "post_id": "2026-12-19-bts-jacky-liang-condolence",
+   "say": "All seven BTS members shared condolences for chef Jacky Liang, who died after a New York subway attack. Their message says no life should ever be taken by senseless violence.",
+   "show": "All seven BTS members shared *condolences* for chef Jacky Liang, who died after a New York subway attack. Their message says no life should ever be taken by senseless violence.",
    "queries": [
     "BTS Singapore National Stadium concert",
-    "방탄소년단 싱가포르 콘서트",
-    "BTS Singapore Arirang tour fans"
-   ]
+    "BTS Jacky Liang condolences",
+    "방탄소년단 싱가포르 콘서트"
+   ],
+   "group": "BTS"
   },
   {
-   "key": "bestie-win",
-   "label": "BESTIE",
+   "key": "lisa-wealth",
+   "label": "LISA",
    "tag": "",
-   "score": 18,
-   "post_id": "2026-12-18-bestie-first-win",
-   "say": "BESTie just won their first ever music show trophy, thirteen years after debut. Love Options took first place on Music Bank with 4,348 points, ahead of CORTIS and ILLIT.",
-   "show": "BESTie just won their *first ever music show trophy*, thirteen years after debut. Love Options took first place on Music Bank with 4,348 points, ahead of CORTIS and ILLIT.",
-   "queries": [
-    "BESTie Love Options Music Bank 1st win",
-    "베스티 러브 옵션 1위 뮤직뱅크",
-    "BESTie Love Options stage"
-   ]
-  },
-  {
-   "key": "album-sales",
-   "label": "ALBUM SALES",
-   "tag": "",
-   "score": 17,
-   "post_id": "2026-12-18-album-sales-100m",
-   "say": "K-pop album sales in Korea passed 100 million copies for the first time in three years, according to Circle Chart. BTS Arirang leads with nearly 4.3 million, then Stray Kids, then CORTIS.",
-   "show": "K-pop album sales in Korea passed *100 million copies* for the first time in three years, according to Circle Chart. BTS Arirang leads with nearly 4.3 million, then Stray Kids, then CORTIS.",
-   "queries": [
-    "BTS Arirang album",
-    "Stray Kids This & That album",
-    "CORTIS GREENGREEN album"
-   ]
-  },
-  {
-   "key": "mark-lee-sm",
-   "label": "MARK LEE",
-   "tag": "DRAMA",
    "score": 13,
-   "say": "Fans are upset with SM after Mark Lee told them at his Windmill fan event that he never got to do things like birthday parties, because he never had the time. Many fans now say he was overworked.",
-   "show": "Fans are upset with SM after Mark Lee told them at his Windmill fan event that he never got to do things like *birthday parties*, because he never had the time. Many fans now say he was overworked.",
+   "say": "Lisa says she owns three mansions, in the US, South Korea and Bangkok, plus three Ferraris. She shared it in a preview of her upcoming appearance on the SBS show Secretary Jin.",
+   "show": "Lisa says she owns *three mansions*, in the US, South Korea and Bangkok, plus three Ferraris. She shared it in a preview of her upcoming appearance on the SBS show Secretary Jin.",
    "queries": [
-    "Mark Lee Windmill fan event Lotte World",
-    "마크 윈드밀 팬이벤트 롯데월드",
-    "Mark Lee Windmill stage"
-   ]
+    "Lisa Secretary Jin SBS",
+    "리사 스태프 진 비서진 집 페라리",
+    "Lisa BLACKPINK Lalisa"
+   ],
+   "group": "BLACKPINK"
   }
  ],
- "created": "2026-12-18T19:28-05:00"
+ "created": "2026-12-19T19:30-05:00"
 }
