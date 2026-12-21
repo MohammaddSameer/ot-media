@@ -1,86 +1,99 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "intro": {
   "say": "Today's K-pop updates. Five stories you need to know.",
-  "show": "Today's *K-pop* updates. Five stories you need to know."
+  "show": "Today's K-pop updates. *Five* stories you need to know."
  },
  "end": {
-  "say": "Which story surprised you most? Tell us in the comments.",
-  "show": "Which story *surprised* you most? Tell us in the comments."
+  "say": "Which story surprised you most?",
+  "show": "Which story *surprised* you most?"
+ },
+ "opener": {
+  "who": "BTS",
+  "story": "bang-si-hyuk",
+  "queries": [
+   "BTS 직캠 뮤직뱅크",
+   "BTS fancam Music Bank",
+   "BTS 직캠 인기가요"
+  ]
  },
  "stories": [
   {
-   "key": "lisa",
-   "label": "LISA",
-   "tag": "",
-   "score": 17,
-   "post_id": "2026-12-20-lisa-secretary-jin-homes-ferraris",
-   "say": "First, Lisa. On an S B S variety show, she was asked how many houses she owns. She said it was hard to answer, then named homes in the U S, South Korea and Thailand. She also invited two hosts to Las Vegas.",
-   "show": "First, *Lisa*. On an SBS variety show, she was asked how many houses she owns. She said it was hard to answer, then named homes in the US, South Korea and Thailand. She also invited two hosts to Las Vegas.",
+   "key": "bang-si-hyuk",
+   "label": "HYBE",
+   "tag": "DRAMA",
+   "score": 18,
+   "say": "Prosecutors are expected to question HYBE chairman Bang Si-hyuk before the year ends. It is over allegations of fraud tied to the company's IPO. Nothing has been decided yet.",
+   "show": "Prosecutors are expected to question HYBE chairman *Bang Si-hyuk* before the year ends. It is over allegations of fraud tied to the company's IPO. Nothing has been decided yet.",
    "queries": [
-    "Lisa BLACKPINK Anywhere Secretaries Las Vegas Lee Seo-jin",
-    "리사 이서진 라스베이거스 비서진",
-    "Lisa Las Vegas SBS variety preview"
+    "방시혁 검찰 소환",
+    "Bang Si-hyuk prosecutors HYBE IPO",
+    "방시혁 하이브 상장 의혹"
    ],
    "urls": []
   },
   {
-   "key": "bts",
+   "key": "jungkook-winter",
+   "label": "JUNGKOOK",
+   "tag": "RUMOR",
+   "score": 14,
+   "say": "Fans are speculating about Jungkook and aespa's Winter again. Netizens say he keeps his sleeves long at the Arirang tour shows, and link it to a rumored couple tattoo. Nothing is confirmed.",
+   "show": "Fans are speculating about *Jungkook* and aespa's Winter again. Netizens say he keeps his sleeves long at the Arirang tour shows, and link it to a rumored couple tattoo. Nothing is confirmed.",
+   "queries": [
+    "정국 윈터 열애설",
+    "Jungkook Winter dating rumor",
+    "BTS Jungkook Arirang tour concert",
+    "정국 콘서트 직캠"
+   ],
+   "urls": [],
+   "ig_names": [
+    "Jungkook"
+   ]
+  },
+  {
+   "key": "v-shirtless",
+   "label": "V",
+   "tag": "DEBATE",
+   "score": 12,
+   "say": "Netizens are split over V's shirtless photo. Some say it shows a double standard between male and female idols, while others say the hate is just jealousy.",
+   "show": "Netizens are split over *V's* shirtless photo. Some say it shows a double standard between male and female idols, while others say the hate is just jealousy.",
+   "queries": [
+    "BTS V shirtless photo reaction",
+    "뷔 상의탈의 사진 논란",
+    "BTS V Arirang concert"
+   ],
+   "urls": [],
+   "group": "BTS"
+  },
+  {
+   "key": "gallup-bts",
    "label": "BTS",
    "tag": "",
-   "score": 14,
-   "say": "Next, BTS. NME put Arirang at number 34 on its 50 best albums of 2026. The critic called the March comeback seismic, and praised Hooligan and Aliens.",
-   "show": "Next, *BTS*. NME put Arirang at number 34 on its 50 best albums of 2026. The critic called the March comeback seismic, and praised Hooligan and Aliens.",
+   "score": 20,
+   "post_id": "2026-12-21-gallup-most-beloved-2026",
+   "say": "In Gallup Korea's 2026 poll, BTS is the favorite artist for ages thirteen to thirty nine, with twenty two point six percent. It ends a four year wait for the top spot. IU came second, and IVE third.",
+   "show": "In Gallup Korea's 2026 poll, *BTS* is the favorite artist for ages 13 to 39, with 22.6 percent. It ends a four year wait for the top spot. IU came second, and IVE third.",
    "queries": [
-    "BTS Arirang Hooligan stage",
-    "BTS Aliens Arirang live performance",
-    "방탄소년단 아리랑 후리건 무대"
+    "BTS Gallup 2026 favorite artist",
+    "갤럽 올해의 가수 2026 방탄소년단",
+    "BTS Arirang tour stage"
    ],
    "urls": []
   },
   {
-   "key": "zb1",
-   "label": "ZEROBASEONE",
-   "tag": "",
-   "score": 14,
-   "say": "Zero Base One dropped a cinematic trailer for Fine Control, their seventh mini album, out January eighteenth.",
-   "show": "ZEROBASEONE dropped a cinematic trailer for *Fine Control*, their seventh mini album, out January 18.",
-   "queries": [
-    "ZEROBASEONE Fine Control trailer",
-    "제로베이스원 Fine Control F-Film",
-    "ZEROBASEONE stage performance"
-   ],
-   "urls": []
-  },
-  {
-   "key": "gd",
-   "label": "G-DRAGON",
+   "key": "idntt-juho",
+   "label": "IDNTT",
    "tag": "",
    "score": 13,
-   "say": "G-Dragon is laughing about a confession from TV host Jung Hyung Don, who said he deleted G-Dragon's phone number. G-Dragon's reply to the clip: Ha, what am I going to do with this hyung?",
-   "show": "*G-Dragon* is laughing about a confession from TV host Jung Hyung Don, who said he deleted G-Dragon's phone number. G-Dragon's reply to the clip: Ha, what am I going to do with this hyung?",
+   "say": "Boy group idntt announced that member JuHo is leaving. Their agency Modhaus said it was a mutual decision because their directions differ.",
+   "show": "Boy group *idntt* announced that member JuHo is leaving. Their agency Modhaus said it was a mutual decision because their directions differ.",
    "queries": [
-    "지드래곤 정형돈 번호 삭제",
-    "G-Dragon Jung Hyung Don deleted phone number",
-    "G-Dragon Infinite Challenge Free Road music festival"
-   ],
-   "urls": []
-  },
-  {
-   "key": "onf",
-   "label": "ONF",
-   "tag": "",
-   "score": 13,
-   "say": "Last, O N F surprised fans at midnight with a trailer for Nocturne, their tenth mini album. No release date yet.",
-   "show": "Last, *ONF* surprised fans at midnight with a trailer for Nocturne, their tenth mini album. No release date yet.",
-   "queries": [
-    "ONF NOCTURNE trailer",
-    "온앤오프 NOCTURNE 트레일러",
-    "ONF stage performance"
+    "idntt JuHo departure",
+    "idntt 주호 탈퇴",
+    "idntt stage"
    ],
    "urls": []
   }
  ],
- "drama_note": "Dec 20 5:25PM: headlines.sh 24h (Koreaboo/Soompi/hellokpop), buzz.py, benchmark pages, web search; only anonymous/unconfirmed items (no idol rumor confirmed by 2+ sources, none usable per body/health/minor rules)",
- "created": "2026-12-20T17:29-05:00"
+ "created": "2026-12-21T17:29-05:00"
 }
