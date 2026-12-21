@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-21
+- **Top 3:** Daily news recap Reel (Dec 16: I-DLE, TWS, BTS), reach 512 (the only post past single digits); CUBE legal action over AI fake images of i-dle, reach 3 (agency statement); IVE Yujin and Wonyoung MAMA feud answer, reach 2 (fan debate).
+- **Bottom 3:** G-Dragon GiiiRIP cover story, reach 0 (video stills, no hook); BTS condolence for Jacky Liang, reach 0 (sensitive, low shareability); K-pop album sales 100M chart, reach 0 (chart, no angle).
+- **Follows gained this week:** followers 41, down 81 since Dec 14 (52 to 41 at last check); likely inactive-follower clean-up, not a post effect. Only a few posts have stats this week, so conclusions are weak.
+- **Competitors' best formats:** news carousels on big names and short surprise stories (Jonghyun anniversary 372x, Taemin art ambassador 34x, ATEEZ San skincare ambassador 22.6x, Stray Kids 23rd 100M MV 18x, V Cartier Christmas 17.9x), plus BTS-ATEEZ Singapore moments (4.2x).
+- **Verdict on last week's change:** fan debates and tours did not beat the median (Fan debate 2, Tour dates 0); the daily news recap is the one format breaking out (reach 512 vs median 3).
+**Change to try this week:** lead carousels with a big-name surprise or brand/ambassador moment (BTS, ATEEZ, V, Taemin tier) and an official photo cover, and skip chart, sales and condolence posts.
+
 ## 2026-12-14
 - **Top 3:** BTS ARIRANG tour Billboard Boxscore year-end record chart carousel, reach 10 (biggest act, 8 slides); Hyeri AAA posture apology fan debate, reach 9, +2 follows; NewJeans ADOR plans receipt, reach 7, +4 follows (saga news with an official photo).
 - **Bottom 3:** BTS SUGA x Loop Switch earplugs, reach 0 (merch ad, no turn); Stray Kids TOPLINE 100M views chart, reach 1; Stray Kids THIS & THAT Billboard 200 chart, reach 1 (routine chart wins with no angle).
