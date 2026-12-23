@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "intro": {
   "say": "Today's K-pop updates. Five stories you need to know.",
   "show": "Today's K-pop updates. Five stories you need to know."
@@ -10,94 +10,144 @@
  },
  "stories": [
   {
-   "key": "cha-eunwoo",
-   "label": "CHA EUNWOO",
-   "tag": "DRAMA",
-   "say": "Reports say Cha Eunwoo's agency Fantagio told investors his return to normal entertainment work is virtually impossible. The filing cites his tax controversy and military hiatus. Yet a day earlier, the agency left the door open to a drama.",
-   "show": "Reports say Cha Eunwoo's agency Fantagio told investors his return to normal entertainment work is virtually impossible. The filing cites his tax controversy and military hiatus. Yet a day earlier, the agency left the door open to a drama.",
+   "key": "sakura",
+   "label": "SAKURA",
+   "tag": "DEBATE",
+   "say": "LE SSERAFIM's Sakura is at the center of a debate over her Santa outfit from the Kyocera Dome tour finale. Some fans call it a cute, festive look. Others say it was too revealing for the stage.",
+   "show": "LE SSERAFIM's Sakura is at the center of a debate over her Santa outfit from the Kyocera Dome tour finale. Some fans call it a *cute, festive* look. Others say it was *too revealing* for the stage.",
    "queries": [
-    "차은우 팬타지오 증권신고서",
-    "Cha Eunwoo Fantagio return impossible"
+    "LE SSERAFIM Sakura Santa Kyocera Dome fancam",
+    "사쿠라 산타 교세라돔 직캠",
+    "LE SSERAFIM Kyocera Dome Santa Sakura"
    ],
    "articles": [
-    "https://www.koreaboo.com/news/cha-eunwoos-agency-reportedly-deems-return-normal-entertainment-activities-impossible/"
+    "https://www.koreaboo.com/news/le-sserafim-sakura-daring-santa-girl-outfit-sparks-heated-debate/"
    ],
-   "score": 16,
-   "group": "ASTRO"
+   "score": 15,
+   "group": "LE SSERAFIM",
+   "event": {
+    "date": "2026-12-20",
+    "match": [
+     [
+      "sakura",
+      "사쿠라"
+     ],
+     [
+      "sserafim",
+      "세라핌"
+     ]
+    ]
+   }
   },
   {
-   "key": "soyou",
-   "label": "SOYOU",
-   "tag": "DRAMA",
-   "say": "Soyou is clearing up rumors that she made a fortune on stocks and bought a house. She says she never invested in Hynix herself, and never said she bought a house with it. On marriage, she says she has no plans right now.",
-   "show": "Soyou is clearing up rumors that she made a fortune on stocks and bought a house. She says she never invested in Hynix herself, and never said she bought a house with it. On marriage, she says she has no plans right now.",
+   "key": "winter",
+   "label": "WINTER",
+   "tag": "RUMOR",
+   "say": "A clip of aespa's Winter with Avengers star Chris Hemsworth has fans arguing over whether she was too friendly, since he's married. Others joke it ends the Jungkook dating rumors, which are still unconfirmed.",
+   "show": "A clip of aespa's Winter with Avengers star Chris Hemsworth has fans *arguing* over whether she was too friendly, since he's married. Others joke it ends the Jungkook dating rumors, which are still *unconfirmed*.",
    "queries": [
-    "소유 SOYOUGI 하이닉스",
-    "Soyou SISTAR Hynix rumor"
+    "aespa Winter Chris Hemsworth Avengers Doomsday",
+    "윈터 크리스 헴스워스 어벤져스",
+    "aespa Avengers Doomsday video Winter Karina"
    ],
    "articles": [
-    "https://www.koreaboo.com/news/girl-group-idol-divulges-financial-requirement-men-dating-marriage/"
+    "https://www.koreaboo.com/news/aespa-winters-behavior-chris-hemsworth-incites-criticism-linked-bts-jungkook-dating-rumors/"
    ],
    "score": 13,
-   "group": "SISTAR"
+   "group": "aespa"
   },
   {
-   "key": "felix",
-   "label": "FELIX",
-   "tag": "",
-   "say": "Stray Kids' Felix missed a recording of The Seasons after being diagnosed with influenza A. JYP says he had coughing and body aches, and apologized to STAY. Any schedule changes will be announced.",
-   "show": "Stray Kids' Felix missed a recording of The Seasons after being diagnosed with influenza A. JYP says he had coughing and body aches, and apologized to STAY. Any schedule changes will be announced.",
+   "key": "twice",
+   "label": "TZUYU AND DAHYUN",
+   "tag": "RUMOR",
+   "say": "Fans are speculating about a rift between TWICE's Tzuyu and Dahyun. In a backstage clip from the Asia Artist Awards, Tzuyu named ITZY as her favorite singers, not Dahyun. Nothing is confirmed.",
+   "show": "Fans are speculating about a *rift* between TWICE's Tzuyu and Dahyun. In a backstage clip from the Asia Artist Awards, Tzuyu named ITZY as her favorite singers, not Dahyun. Nothing is *confirmed*.",
    "queries": [
-    "Stray Kids Felix The Seasons",
-    "스트레이 키즈 필릭스 독감"
+    "TWICE Tzuyu Dahyun AAA backstage favorite singer ITZY",
+    "쯔위 다현 AAA 좋아하는 가수",
+    "TWICE Tzuyu AAA 2026 hosting"
    ],
    "articles": [
-    "https://www.soompi.com/article/1899483wpp/stray-kids-felix-sits-out-schedule-after-being-diagnosed-with-type-a-influenza"
+    "https://www.koreaboo.com/news/twice-members-embroiled-in-feud-rumors-after-backstage-video-goes-viral/"
    ],
-   "score": 15,
-   "group": "Stray Kids",
-   "post_id": "2026-12-22-felix-influenza"
+   "score": 13,
+   "group": "TWICE",
+   "event": {
+    "date": "2026-12-01",
+    "match": [
+     [
+      "tzuyu",
+      "쯔위"
+     ],
+     [
+      "twice",
+      "트와이스"
+     ]
+    ]
+   }
   },
   {
-   "key": "lee-know",
-   "label": "LEE KNOW",
+   "key": "speed",
+   "label": "ISHOWSPEED",
    "tag": "",
-   "say": "Lee Know is the first Stray Kid to officially debut solo. His album, KNOW, drops January 19, and the trailer stars actress Han Ga In.",
-   "show": "Lee Know is the first Stray Kid to officially debut solo. His album, KNOW, drops January 19, and the trailer stars actress Han Ga In.",
+   "say": "IShowSpeed opened BTS's final Singapore concert, running onstage with a burning torch just before the first song. He first met the members at the World Cup final in July, when RM told him they watch his videos. BTS head to Jakarta next.",
+   "show": "IShowSpeed opened BTS's final Singapore concert, running onstage with a *burning torch* just before the first song. He first met the members at the World Cup final in July, when RM told him they watch his videos. BTS head to Jakarta next.",
    "queries": [
-    "Lee Know KNOW trailer Han Ga In",
-    "리노 솔로 데뷔 KNOW"
+    "IShowSpeed BTS Singapore concert torch fancam",
+    "스피드 방탄소년단 싱가포르 직캠",
+    "IShowSpeed BTS Singapore Hooligan opening"
    ],
    "articles": [
-    "https://www.soompi.com/article/1899507wpp/watch-stray-kids-lee-know-and-han-ga-in-star-in-trailer-for-his-solo-debut"
+    "https://www.kpopstarz.com/articles/323670/20261222/ishowspeed-bts-final-singapore-concert-flaming-torch.htm",
+    "https://en.tempo.co/read/2126201/ishowspeed-kicks-off-bts-final-singapore-show-with-surprise-appearance"
    ],
-   "score": 15,
-   "group": "Stray Kids"
+   "score": 19,
+   "group": "BTS",
+   "queue": "IShowSpeed reportedly at BTS Singapore",
+   "event": {
+    "date": "2026-12-22",
+    "match": [
+     [
+      "speed",
+      "스피드"
+     ],
+     [
+      "bts",
+      "방탄"
+     ]
+    ]
+   }
   },
   {
-   "key": "unb",
-   "label": "UNB",
+   "key": "kaka",
+   "label": "BTS AND KAKA",
    "tag": "",
-   "say": "UNB is coming back after eight years. The project group returns January 13 with a new digital release, and a teaser is out now.",
-   "show": "UNB is coming back after eight years. The project group returns January 13 with a new digital release, and a teaser is out now.",
+   "say": "BTS are bringing in Brazilian football legend Kaká for Run BTS in São Paulo. A preview shows the members facing him on a small pitch. Reports say episode one lands on Christmas Day.",
+   "show": "BTS are bringing in Brazilian football legend *Kaká* for Run BTS in São Paulo. A preview shows the members facing him on a small pitch. Reports say episode one lands on *Christmas Day*.",
    "queries": [
-    "UNB comeback teaser 2027",
-    "UNB 컴백 티저"
+    "BTS Kaka Run BTS Sao Paulo preview",
+    "방탄소년단 카카 런방탄 상파울루"
    ],
    "articles": [
-    "https://www.soompi.com/article/1899513wpp/unb-announces-comeback-date-and-details-for-first-return-in-8-years"
+    "https://www.hellokpop.com/news/bts-teams-up-with-soccer-legend-kaka-for-new-run-bts-episode/"
    ],
-   "score": 14,
-   "group": "UNB"
+   "score": 17,
+   "group": "BTS",
+   "post_id": "2026-12-23-run-bts-kaka-sao-paulo",
+   "event": null
   }
  ],
  "opener": {
-  "who": "Cha Eunwoo",
-  "story": "cha-eunwoo",
+  "who": "BTS",
+  "story": "speed",
   "queries": [
-   "차은우 직캠 뮤직뱅크",
-   "Cha Eunwoo fancam Inkigayo"
+   "BTS 직캠 뮤직뱅크",
+   "BTS fancam Music Bank",
+   "방탄소년단 인기가요 직캠"
   ]
  },
- "created": "2026-12-22T16:28-05:00"
+ "skipped": {
+  "Stray Kids Lee Know announces solo debut": "duplicate: already in the Dec 22 recap and posted as a carousel today"
+ },
+ "created": "2026-12-23T16:29-05:00"
 }
