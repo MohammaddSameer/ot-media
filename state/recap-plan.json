@@ -1,153 +1,142 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "intro": {
-  "say": "Today's K-pop updates. Five stories you need to know.",
-  "show": "Today's K-pop updates. Five stories you need to know."
+  "say": "Today's K-pop updates. Six stories you need to know.",
+  "show": "Today's *K-pop* updates. Six stories you need to know."
  },
  "end": {
-  "say": "Which story surprised you most?",
-  "show": "Which story surprised you most?"
+  "say": "Which story surprised you most? Tell us in the comments.",
+  "show": "Which story *surprised* you most? Tell us in the comments."
  },
  "stories": [
   {
-   "key": "sakura",
-   "label": "SAKURA",
-   "tag": "DEBATE",
-   "say": "LE SSERAFIM's Sakura is at the center of a debate over her Santa outfit from the Kyocera Dome tour finale. Some fans call it a cute, festive look. Others say it was too revealing for the stage.",
-   "show": "LE SSERAFIM's Sakura is at the center of a debate over her Santa outfit from the Kyocera Dome tour finale. Some fans call it a *cute, festive* look. Others say it was *too revealing* for the stage.",
+   "key": "nssign",
+   "label": "N.SSIGN",
+   "tag": "DRAMA",
+   "say": "N-Sign's seven members just filed a court injunction to suspend their contract with their agency, N-C-H Entertainment. They say they still plan to stay together as seven.",
+   "show": "N-Sign's seven members just filed a court injunction to suspend their contract with their agency, N-C-H Entertainment. They say they still plan to stay together as seven.",
    "queries": [
-    "LE SSERAFIM Sakura Santa Kyocera Dome fancam",
-    "사쿠라 산타 교세라돔 직캠",
-    "LE SSERAFIM Kyocera Dome Santa Sakura"
+    "n.SSign 엔싸인 가처분",
+    "n.SSign members injunction agency"
    ],
    "articles": [
-    "https://www.koreaboo.com/news/le-sserafim-sakura-daring-santa-girl-outfit-sparks-heated-debate/"
-   ],
-   "score": 15,
-   "group": "LE SSERAFIM",
-   "event": {
-    "date": "2026-12-20",
-    "match": [
-     [
-      "sakura",
-      "사쿠라"
-     ],
-     [
-      "sserafim",
-      "세라핌"
-     ]
-    ]
-   }
-  },
-  {
-   "key": "winter",
-   "label": "WINTER",
-   "tag": "RUMOR",
-   "say": "A clip of aespa's Winter with Avengers star Chris Hemsworth has fans arguing over whether she was too friendly, since he's married. Others joke it ends the Jungkook dating rumors, which are still unconfirmed.",
-   "show": "A clip of aespa's Winter with Avengers star Chris Hemsworth has fans *arguing* over whether she was too friendly, since he's married. Others joke it ends the Jungkook dating rumors, which are still *unconfirmed*.",
-   "queries": [
-    "aespa Winter Chris Hemsworth Avengers Doomsday",
-    "윈터 크리스 헴스워스 어벤져스",
-    "aespa Avengers Doomsday video Winter Karina"
-   ],
-   "articles": [
-    "https://www.koreaboo.com/news/aespa-winters-behavior-chris-hemsworth-incites-criticism-linked-bts-jungkook-dating-rumors/"
-   ],
-   "score": 13,
-   "group": "aespa"
-  },
-  {
-   "key": "twice",
-   "label": "TZUYU AND DAHYUN",
-   "tag": "RUMOR",
-   "say": "Fans are speculating about a rift between TWICE's Tzuyu and Dahyun. In a backstage clip from the Asia Artist Awards, Tzuyu named ITZY as her favorite singers, not Dahyun. Nothing is confirmed.",
-   "show": "Fans are speculating about a *rift* between TWICE's Tzuyu and Dahyun. In a backstage clip from the Asia Artist Awards, Tzuyu named ITZY as her favorite singers, not Dahyun. Nothing is *confirmed*.",
-   "queries": [
-    "TWICE Tzuyu Dahyun AAA backstage favorite singer ITZY",
-    "쯔위 다현 AAA 좋아하는 가수",
-    "TWICE Tzuyu AAA 2026 hosting"
-   ],
-   "articles": [
-    "https://www.koreaboo.com/news/twice-members-embroiled-in-feud-rumors-after-backstage-video-goes-viral/"
-   ],
-   "score": 13,
-   "group": "TWICE",
-   "event": {
-    "date": "2026-12-01",
-    "match": [
-     [
-      "tzuyu",
-      "쯔위"
-     ],
-     [
-      "twice",
-      "트와이스"
-     ]
-    ]
-   }
-  },
-  {
-   "key": "speed",
-   "label": "ISHOWSPEED",
-   "tag": "",
-   "say": "IShowSpeed opened BTS's final Singapore concert, running onstage with a burning torch just before the first song. He first met the members at the World Cup final in July, when RM told him they watch his videos. BTS head to Jakarta next.",
-   "show": "IShowSpeed opened BTS's final Singapore concert, running onstage with a *burning torch* just before the first song. He first met the members at the World Cup final in July, when RM told him they watch his videos. BTS head to Jakarta next.",
-   "queries": [
-    "IShowSpeed BTS Singapore concert torch fancam",
-    "스피드 방탄소년단 싱가포르 직캠",
-    "IShowSpeed BTS Singapore Hooligan opening"
-   ],
-   "articles": [
-    "https://www.kpopstarz.com/articles/323670/20261222/ishowspeed-bts-final-singapore-concert-flaming-torch.htm",
-    "https://en.tempo.co/read/2126201/ishowspeed-kicks-off-bts-final-singapore-show-with-surprise-appearance"
-   ],
-   "score": 19,
-   "group": "BTS",
-   "queue": "IShowSpeed reportedly at BTS Singapore",
-   "event": {
-    "date": "2026-12-22",
-    "match": [
-     [
-      "speed",
-      "스피드"
-     ],
-     [
-      "bts",
-      "방탄"
-     ]
-    ]
-   }
-  },
-  {
-   "key": "kaka",
-   "label": "BTS AND KAKA",
-   "tag": "",
-   "say": "BTS are bringing in Brazilian football legend Kaká for Run BTS in São Paulo. A preview shows the members facing him on a small pitch. Reports say episode one lands on Christmas Day.",
-   "show": "BTS are bringing in Brazilian football legend *Kaká* for Run BTS in São Paulo. A preview shows the members facing him on a small pitch. Reports say episode one lands on *Christmas Day*.",
-   "queries": [
-    "BTS Kaka Run BTS Sao Paulo preview",
-    "방탄소년단 카카 런방탄 상파울루"
-   ],
-   "articles": [
-    "https://www.hellokpop.com/news/bts-teams-up-with-soccer-legend-kaka-for-new-run-bts-episode/"
+    "https://www.koreaboo.com/news/kpop-idol-group-suddenly-files-injunction-agency-suspend-contracts/"
    ],
    "score": 17,
-   "group": "BTS",
-   "post_id": "2026-12-23-run-bts-kaka-sao-paulo",
+   "event": null,
+   "queue": "n.SSign's 7 members file injunction"
+  },
+  {
+   "key": "iu",
+   "label": "IU",
+   "tag": "DRAMA",
+   "say": "IU turned off the comments on her Instagram. Fans say it followed political comments, with some people demanding she back protesters the way she once paid for food at a rally two years ago.",
+   "show": "IU turned off the comments on her Instagram. Fans say it followed political comments, with some people demanding she back protesters the way she once paid for food at a rally two years ago.",
+   "queries": [
+    "아이유 인스타 댓글 차단",
+    "IU Instagram comments turned off"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/iu-faces-massive-backlash-act-politics/"
+   ],
+   "score": 16,
+   "event": null
+  },
+  {
+   "key": "andteam",
+   "label": "AND TEAM",
+   "tag": "DRAMA",
+   "say": "Fans say &TEAM's Harua is facing fresh backlash at Gayo Daejeon. Netizens are upset over his center spot on the red carpet, and some claim fans went dark in the crowd during their stage. None of it is confirmed.",
+   "show": "Fans say &TEAM's Harua is facing fresh backlash at Gayo Daejeon. Netizens are upset over his center spot on the red carpet, and some claim fans went dark in the crowd during their stage. None of it is confirmed.",
+   "queries": [
+    "&TEAM Harua Gayo Daejeon 직캠",
+    "앤팀 가요대전 직캠",
+    "&TEAM Gayo Daejeon fancam"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/hybe-idol-actions-gayo-daejeon-kim-soo-hyun-controversy-fury/",
+    "https://www.koreaboo.com/news/hybe-group-seemingly-hit-brutal-black-ocean-gayo-daejeon/"
+   ],
+   "score": 15,
+   "event": {
+    "date": "2026-12-24",
+    "match": [
+     [
+      "team",
+      "앤팀",
+      "&team"
+     ]
+    ]
+   }
+  },
+  {
+   "key": "jisoo",
+   "label": "JISOO",
+   "tag": "",
+   "say": "Jisoo announced her first full album, called Blur, coming April second. She revealed it on her own Instagram.",
+   "show": "Jisoo announced her first full album, called Blur, coming April second. She revealed it on her own Instagram.",
+   "queries": [
+    "지수 블러 앨범",
+    "JISOO Blur album announcement"
+   ],
+   "articles": [
+    "https://www.instagram.com/p/DhU2XC5RXFN/"
+   ],
+   "score": 20,
+   "event": null,
+   "post_id": "2026-12-24-jisoo-blur-album"
+  },
+  {
+   "key": "gayo",
+   "label": "GAYO DAEJEON",
+   "tag": "",
+   "say": "SBS Gayo Daejeon kicked off its thirtieth anniversary, and for the first time it's a two day show. Stars filled the red carpet on day one.",
+   "show": "SBS Gayo Daejeon kicked off its thirtieth anniversary, and for the first time it's a two day show. Stars filled the red carpet on day one.",
+   "queries": [
+    "2026 SBS 가요대전 직캠",
+    "SBS Gayo Daejeon 2026 stage"
+   ],
+   "articles": [
+    "https://www.soompi.com/article/1900198wpp/stars-rock-the-red-carpet-at-2026-sbs-gayo-daejeon-day-1"
+   ],
+   "score": 19,
+   "event": {
+    "date": "2026-12-24",
+    "match": [
+     [
+      "가요대전",
+      "gayo"
+     ]
+    ]
+   },
+   "post_id": "2026-12-24-gayo-daejeon-day1-red-carpet",
+   "queue": "SBS Gayo Daejeon 2026 Day 1 red carpet l"
+  },
+  {
+   "key": "viviz",
+   "label": "VIVIZ",
+   "tag": "",
+   "say": "Eunha, SinB and Umji are coming back as VIVIZ, with a brand new logo. They signed with a new agency in October.",
+   "show": "Eunha, SinB and Umji are coming back as VIVIZ, with a brand new logo. They signed with a new agency in October.",
+   "queries": [
+    "VIVIZ 엄지 신비 은하 직캠",
+    "VIVIZ fancam"
+   ],
+   "articles": [
+    "https://www.soompi.com/article/1900247wpp/eunha-sinb-and-umji-to-resume-activities-as-viviz-unveil-new-logo"
+   ],
+   "score": 16,
    "event": null
   }
  ],
  "opener": {
-  "who": "BTS",
-  "story": "speed",
+  "who": "Jisoo",
+  "story": "jisoo",
   "queries": [
-   "BTS 직캠 뮤직뱅크",
-   "BTS fancam Music Bank",
-   "방탄소년단 인기가요 직캠"
+   "지수 직캠 인기가요",
+   "JISOO fancam Inkigayo",
+   "BLACKPINK Jisoo solo fancam Music Bank"
   ]
  },
- "skipped": {
-  "Stray Kids Lee Know announces solo debut": "duplicate: already in the Dec 22 recap and posted as a carousel today"
- },
- "created": "2026-12-23T16:29-05:00"
+ "created": "2026-12-24T16:29-05:00"
 }
