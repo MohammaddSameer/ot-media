@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-24",
+ "intro": {
+  "say": "Today's K-pop updates. Six stories you need to know.",
+  "show": "Today's *K-pop* updates. Six stories you need to know."
+ },
+ "end": {
+  "say": "Which story surprised you most? Tell us in the comments.",
+  "show": "Which story *surprised* you most? Tell us in the comments."
+ },
+ "stories": [
+  {
+   "key": "nssign",
+   "label": "N.SSIGN",
+   "tag": "DRAMA",
+   "say": "N-Sign's seven members just filed a court injunction to suspend their contract with their agency, N-C-H Entertainment. They say they still plan to stay together as seven.",
+   "show": "N-Sign's seven members just filed a court injunction to suspend their contract with their agency, N-C-H Entertainment. They say they still plan to stay together as seven.",
+   "queries": [
+    "n.SSign 엔싸인 가처분",
+    "n.SSign members injunction agency"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/kpop-idol-group-suddenly-files-injunction-agency-suspend-contracts/"
+   ],
+   "score": 17,
+   "event": null,
+   "queue": "n.SSign's 7 members file injunction"
+  },
+  {
+   "key": "iu",
+   "label": "IU",
+   "tag": "DRAMA",
+   "say": "IU turned off the comments on her Instagram. Fans say it followed political comments, with some people demanding she back protesters the way she once paid for food at a rally two years ago.",
+   "show": "IU turned off the comments on her Instagram. Fans say it followed political comments, with some people demanding she back protesters the way she once paid for food at a rally two years ago.",
+   "queries": [
+    "아이유 인스타 댓글 차단",
+    "IU Instagram comments turned off"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/iu-faces-massive-backlash-act-politics/"
+   ],
+   "score": 16,
+   "event": null
+  },
+  {
+   "key": "andteam",
+   "label": "AND TEAM",
+   "tag": "DRAMA",
+   "say": "Fans say &TEAM's Harua is facing fresh backlash at Gayo Daejeon. Netizens are upset over his center spot on the red carpet, and some claim fans went dark in the crowd during their stage. None of it is confirmed.",
+   "show": "Fans say &TEAM's Harua is facing fresh backlash at Gayo Daejeon. Netizens are upset over his center spot on the red carpet, and some claim fans went dark in the crowd during their stage. None of it is confirmed.",
+   "queries": [
+    "&TEAM Harua Gayo Daejeon 직캠",
+    "앤팀 가요대전 직캠",
+    "&TEAM Gayo Daejeon fancam"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/hybe-idol-actions-gayo-daejeon-kim-soo-hyun-controversy-fury/",
+    "https://www.koreaboo.com/news/hybe-group-seemingly-hit-brutal-black-ocean-gayo-daejeon/"
+   ],
+   "score": 15,
+   "event": {
+    "date": "2026-12-24",
+    "match": [
+     [
+      "team",
+      "앤팀",
+      "&team"
+     ]
+    ]
+   }
+  },
+  {
+   "key": "jisoo",
+   "label": "JISOO",
+   "tag": "",
+   "say": "Jisoo announced her first full album, called Blur, coming April second. She revealed it on her own Instagram.",
+   "show": "Jisoo announced her first full album, called Blur, coming April second. She revealed it on her own Instagram.",
+   "queries": [
+    "지수 블러 앨범",
+    "JISOO Blur album announcement"
+   ],
+   "articles": [
+    "https://www.instagram.com/p/DhU2XC5RXFN/"
+   ],
+   "score": 20,
+   "event": null,
+   "post_id": "2026-12-24-jisoo-blur-album"
+  },
+  {
+   "key": "gayo",
+   "label": "GAYO DAEJEON",
+   "tag": "",
+   "say": "SBS Gayo Daejeon kicked off its thirtieth anniversary, and for the first time it's a two day show. Stars filled the red carpet on day one.",
+   "show": "SBS Gayo Daejeon kicked off its thirtieth anniversary, and for the first time it's a two day show. Stars filled the red carpet on day one.",
+   "queries": [
+    "2026 SBS 가요대전 직캠",
+    "SBS Gayo Daejeon 2026 stage"
+   ],
+   "articles": [
+    "https://www.soompi.com/article/1900198wpp/stars-rock-the-red-carpet-at-2026-sbs-gayo-daejeon-day-1"
+   ],
+   "score": 19,
+   "event": {
+    "date": "2026-12-24",
+    "match": [
+     [
+      "가요대전",
+      "gayo"
+     ]
+    ]
+   },
+   "post_id": "2026-12-24-gayo-daejeon-day1-red-carpet",
+   "queue": "SBS Gayo Daejeon 2026 Day 1 red carpet l"
+  },
+  {
+   "key": "viviz",
+   "label": "VIVIZ",
+   "tag": "",
+   "say": "Eunha, SinB and Umji are coming back as VIVIZ, with a brand new logo. They signed with a new agency in October.",
+   "show": "Eunha, SinB and Umji are coming back as VIVIZ, with a brand new logo. They signed with a new agency in October.",
+   "queries": [
+    "VIVIZ 엄지 신비 은하 직캠",
+    "VIVIZ fancam"
+   ],
+   "articles": [
+    "https://www.soompi.com/article/1900247wpp/eunha-sinb-and-umji-to-resume-activities-as-viviz-unveil-new-logo"
+   ],
+   "score": 16,
+   "event": null
+  }
+ ],
+ "opener": {
+  "who": "Jisoo",
+  "story": "jisoo",
+  "queries": [
+   "지수 직캠 인기가요",
+   "JISOO fancam Inkigayo",
+   "BLACKPINK Jisoo solo fancam Music Bank"
+  ]
+ },
+ "created": "2026-12-24T16:29-05:00"
+}

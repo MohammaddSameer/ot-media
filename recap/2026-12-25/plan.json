@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-25",
+ "intro": {
+  "say": "Today's K-pop updates. Five stories you need to know.",
+  "show": "Today's *K-pop* updates. Five stories you need to know."
+ },
+ "end": {
+  "say": "Which story surprised you most? Tell us in the comments.",
+  "show": "Which story *surprised* you most? Tell us in the comments."
+ },
+ "stories": [
+  {
+   "key": "yuri",
+   "label": "YURI",
+   "tag": "DRAMA",
+   "say": "Following IU, Girls' Generation's Yuri is facing angry comments over politics, with netizens demanding she prepay for food. Her agency says it's preparing criminal and civil legal action, with no leniency and no settlements.",
+   "show": "Following IU, Girls' Generation's Yuri is facing angry comments over politics, with netizens demanding she prepay for food. Her agency says it's preparing criminal and civil *legal action*, with no leniency and no settlements.",
+   "queries": [
+    "유리 소녀시대 소속사 법적대응",
+    "Girls' Generation Yuri legal action malicious comments"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/following-iu-another-female-kpop-idol-dragged-political-mess/"
+   ],
+   "score": 15,
+   "event": null,
+   "queue": "Girls' Generation Yuri's agency threatens"
+  },
+  {
+   "key": "yujin",
+   "label": "YUJIN",
+   "tag": "DRAMA",
+   "say": "A laser pointer was aimed at IVE Yujin's face while she hosted SBS Gayo Daejeon on Christmas Eve, live on air. Fans are furious. Lasers like that can cause serious eye damage.",
+   "show": "A *laser pointer* was aimed at IVE Yujin's face while she hosted SBS Gayo Daejeon on Christmas Eve, live on air. Fans are furious. Lasers like that can cause serious eye damage.",
+   "queries": [
+    "안유진 레이저 가요대전",
+    "Yujin laser pointer Gayo Daejeon MC",
+    "안유진 가요대전 마무리 멘트 직캠"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/ive-yujin-gets-hit-laser-attack/"
+   ],
+   "score": 14,
+   "event": {
+    "date": "2026-12-24",
+    "match": [
+     [
+      "yujin",
+      "유진"
+     ]
+    ]
+   }
+  },
+  {
+   "key": "txt",
+   "label": "T X T",
+   "tag": "DEBATE",
+   "say": "T X T is under fire over a resurfaced variety clip. Beomgyu wore sagging pants, and the members joked he looked like CORTIS's Martin. Some fans call it racist mockery, while others say it was a friendly callback to a labelmate.",
+   "show": "T X T is under fire over a resurfaced variety clip. Beomgyu wore sagging pants, and the members joked he looked like CORTIS's Martin. Some fans call it *racist mockery*, while others say it was a friendly callback to a labelmate.",
+   "queries": [
+    "TXT Beomgyu Martin CORTIS clip TO DO X TXT",
+    "투바투 범규 마틴 코르티스 투두엑스투모로우"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/txt-fire-racist-behavior-mocking-hybe-juniors/"
+   ],
+   "score": 14,
+   "event": null,
+   "queue": "TXT backlash over resurfaced Martin"
+  },
+  {
+   "key": "gayo",
+   "label": "GAYO DAEJEON",
+   "tag": "",
+   "say": "Gayo Daejeon wrapped up night two on Christmas Day, hosted by Jisoo, T W S's Shinyu and Boynextdoor's Woonhak. Jisoo sang Mistletoe with them, and Stray Kids, BABYMONSTER and SHINee took the stage.",
+   "show": "Gayo Daejeon wrapped up night two on Christmas Day, hosted by Jisoo, T W S's Shinyu and Boynextdoor's Woonhak. Jisoo sang *Mistletoe* with them, and Stray Kids, BABYMONSTER and SHINee took the stage.",
+   "queries": [
+    "2026 SBS 가요대전 12월 25일 직캠",
+    "SBS Gayo Daejeon 2026 Day 2 stage",
+    "지수 미슬토 가요대전 직캠"
+   ],
+   "articles": [
+    "https://www.soompi.com/article/1900423wpp/stars-celebrate-christmas-on-the-red-carpet-at-2026-sbs-gayo-daejeon-day-2",
+    "https://www.soompi.com/article/1900481wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-2"
+   ],
+   "score": 18,
+   "event": {
+    "date": "2026-12-25",
+    "match": [
+     [
+      "가요대전",
+      "gayo"
+     ]
+    ]
+   },
+   "post_id": "2026-12-25-gayo-daejeon-day2-red-carpet",
+   "queue": "SBS Gayo Daejeon Day 2 Christmas red carpet"
+  },
+  {
+   "key": "lisa",
+   "label": "LISA",
+   "tag": "",
+   "say": "BLACKPINK's Lisa says she wants to get married soon. In a preview of her Christmas Day episode of My Genie Secretary, she says there's no set time to marry, but she wants it soon, and dreams of walking down the aisle with her father.",
+   "show": "BLACKPINK's Lisa says she *wants to get married soon*. In a preview of her Christmas Day episode of My Genie Secretary, she says there's no set time to marry, but she wants it soon, and dreams of walking down the aisle with her father.",
+   "queries": [
+    "리사 비서진 결혼",
+    "Lisa My Genie Secretary Secretary Jin preview marriage"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/blackpink-lisa-drops-unexpected-marriage-confession-dating-breakup-rumors/"
+   ],
+   "score": 17,
+   "event": null,
+   "queue": "Lisa says she wants to get married"
+  }
+ ],
+ "opener": {
+  "who": "Lisa",
+  "story": "lisa",
+  "queries": [
+   "리사 직캠 인기가요",
+   "LISA fancam Inkigayo",
+   "BLACKPINK Lisa solo fancam Music Bank"
+  ]
+ },
+ "created": "2026-12-25T16:29-05:00"
+}
