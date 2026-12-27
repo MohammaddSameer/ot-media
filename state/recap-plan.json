@@ -1,8 +1,8 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "intro": {
-  "say": "Today's K-pop updates. Five stories you need to know.",
-  "show": "Today's *K-pop* updates. Five stories you need to know."
+  "say": "Today's K-pop updates. Six stories you need to know.",
+  "show": "Today's *K-pop* updates. Six stories you need to know."
  },
  "end": {
   "say": "Follow for tomorrow's updates.",
@@ -10,102 +10,138 @@
  },
  "stories": [
   {
-   "key": "wonyoung",
-   "label": "WONYOUNG",
-   "tag": "DEBATE",
-   "score": 16,
+   "key": "nsign",
+   "label": "N.SSIGN",
+   "tag": "DRAMA",
+   "score": 17,
    "event": null,
-   "queue": "IVE Wonyoung tradwife",
-   "say": "IVE's Wonyoung is facing backlash after an old vlog resurfaced. Asked about her goal in life, she said she would like to live extravagantly with a husband, and that she thinks she would be a good wife. She called it half joking. Netizens are arguing over whether the remarks are harmless or old fashioned.",
-   "show": "IVE's *Wonyoung* is facing backlash after an old vlog resurfaced. Asked about her goal in life, she said she would like to live extravagantly with a husband, and that she thinks she would be a good wife. She called it half joking. Netizens are arguing over whether the remarks are harmless or old fashioned.",
+   "queue": "n.SSign's 7 members file injunction",
+   "say": "All seven members of N Sign filed a court injunction to suspend their contracts with their agency, which says the contracts remain valid.",
+   "show": "All seven members of *n.SSign* filed a court injunction to suspend their contracts with their agency, which says the contracts remain valid.",
    "queries": [
-    "장원영 직캠 가요대전",
-    "Wonyoung IVE fancam"
+    "엔싸인 가처분 전속계약",
+    "n.SSign fancam 직캠"
    ],
    "articles": [
-    "https://www.koreaboo.com/news/ive-wonyoungs-tradwife-views-trigger-major-backlash/"
+    "https://www.koreatimes.co.kr/entertainment/k-pop/20261227/cravity-re-signs-nssign-heads-to-court",
+    "https://www.allkpop.com/article/2026/12/seven-nssign-members-file-injunction-seeking-suspension-of-exclusive-contracts-with-agency",
+    "https://www.hellokpop.com/news/cravity-renews-contracts-with-starship-entertainment-as-n-ssign-files-injunction-against-n-ch-entertainment/"
    ],
-   "group": "IVE"
+   "group": "n.SSign"
   },
   {
-   "key": "ella",
-   "label": "MEOVV ELLA",
+   "key": "san",
+   "label": "ATEEZ SAN",
+   "tag": "RUMOR",
+   "score": 15,
+   "event": null,
+   "queue": "ATEEZ San says dating rumors are not true",
+   "say": "Dating rumors are swirling around Ay-teez's San after netizens posted so-called proof of a Christmas meal. San told fans on Fromm they are not true, and KQ Entertainment says it will file criminal complaints over baseless rumors.",
+   "show": "Dating rumors are swirling around *ATEEZ's San* after netizens posted so-called proof of a Christmas meal. San told fans on Fromm they are not true, and KQ Entertainment says it will file criminal complaints over baseless rumors.",
+   "queries": [
+    "산 에이티즈 직캠",
+    "ATEEZ San fancam"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/ateezs-san-directly-addresses-viral-dating-rumors-female-singer/",
+    "https://www.koreaboo.com/news/ateezs-san-embroiled-in-explosive-dating-rumors-as-proof-goes-viral/"
+   ],
+   "group": "ATEEZ"
+  },
+  {
+   "key": "giselle",
+   "label": "AESPA GISELLE",
+   "tag": "DEBATE",
+   "score": 14,
+   "event": null,
+   "queue": "aespa Giselle IShowSpeed",
+   "say": "A livestream clip of aespa's Giselle with streamer IShowSpeed is dividing fans. Some accuse her of racism over her reaction, while others say she was simply shy around someone new.",
+   "show": "A livestream clip of *aespa's Giselle* with streamer IShowSpeed is dividing fans. Some accuse her of racism over her reaction, while others say she was simply shy around someone new.",
+   "queries": [
+    "Giselle IShowSpeed aespa",
+    "지젤 스피드 에스파"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/aespa-giselles-interaction-ishowspeed-met-racism-accusations/"
+   ],
+   "group": "aespa"
+  },
+  {
+   "key": "rami",
+   "label": "BABYMONSTER RAMI",
    "tag": "DEBATE",
    "score": 13,
    "event": null,
-   "say": "MEOVV's Ella is in the spotlight after an Instagram story from SBS Gayo Daejeon. Her caption said, The Black Label swag money can't buy. Some fans cheered the clap back, while others say it was a dig at groups from other companies.",
-   "show": "*MEOVV's Ella* is in the spotlight after an Instagram story from SBS Gayo Daejeon. Her caption said, The Black Label swag money can't buy. Some fans cheered the clap back, while others say it was a dig at groups from other companies.",
+   "queue": "BABYMONSTER Rami absent from member update",
+   "say": "BABYMONSTER's Ahyeon posted photos for the group's thousand days, with a sticker of Rami's kiss mark on an old photo. Fans are divided over whether it shows Rami is still in the group or hints she is leaving.",
+   "show": "*BABYMONSTER's* Ahyeon posted photos for the group's thousand days, with a sticker of Rami's kiss mark on an old photo. Fans are divided over whether it shows Rami is still in the group or hints she is leaving.",
    "queries": [
-    "MEOVV Ella 직캠 가요대전",
-    "MEOVV Gayo Daejeon 2026"
+    "BABYMONSTER Rami Ahyeon 1000 days",
+    "베이비몬스터 라미 직캠"
    ],
    "articles": [
-    "https://www.koreaboo.com/news/popular-female-idol-slammed-shading-kpop-rivals-in-controversial-post/"
+    "https://www.koreaboo.com/news/babymonster-member-excluding-rami-in-update-gains-attention/"
    ],
-   "group": "MEOVV"
+   "group": "BABYMONSTER"
   },
   {
-   "key": "ive-mufg",
-   "label": "IVE",
+   "key": "sullyoon",
+   "label": "NMIXX SULLYOON",
    "tag": "",
-   "score": 21,
-   "event": null,
-   "queue": "IVE to headline MUFG",
-   "say": "IVE will headline MUFG Stadium in Tokyo on July third and fourth, 2027, making them the fastest overseas act to hold a solo concert there.",
-   "show": "*IVE* will headline MUFG Stadium in Tokyo on July third and fourth, 2027, making them the fastest overseas act to hold a solo concert there.",
+   "score": 15,
+   "event": {
+    "date": "2026-12-27",
+    "match": [
+     [
+      "nmixx",
+      "엔믹스"
+     ],
+     [
+      "taipei",
+      "타이베이",
+      "wonder",
+      "원더"
+     ]
+    ]
+   },
+   "queue": "NMIXX Sullyoon sits out K-WONDER",
+   "say": "N-Mix's Sullyoon sat out the K-WONDER concert in Taipei. The agency said she was feeling unwell, and the group performed as five.",
+   "show": "*N-Mix's Sullyoon* sat out the K-WONDER concert in Taipei. The agency said she was feeling unwell, and the group performed as five.",
    "queries": [
-    "IVE Tokyo Dome concert fancam",
-    "아이브 도쿄돔 직캠"
+    "NMIXX K-WONDER Taipei fancam",
+    "엔믹스 타이베이 직캠"
    ],
    "articles": [
-    "https://sports.khan.co.kr/en/article/202612240854007"
+    "https://www.soompi.com/article/1900682wpp/nmixxs-sullyoon-sits-out-2026-k-wonder-concert-due-to-health"
    ],
-   "group": "IVE"
+   "group": "NMIXX"
   },
   {
-   "key": "cnn-nye",
-   "label": "STRAY KIDS AND I-DLE",
+   "key": "nctdream",
+   "label": "NCT DREAM",
    "tag": "",
-   "score": 19,
+   "score": 13,
    "event": null,
-   "queue": "Stray Kids and i-dle to perform on CNN",
-   "say": "Stray Kids and i-dle will perform on CNN's New Year's Eve Live special from Seoul.",
-   "show": "*Stray Kids* and *i-dle* will perform on CNN's New Year's Eve Live special from Seoul.",
+   "queue": "NCT DREAM Jeno and Jaemin 'getting married'",
+   "say": "On a Weverse live, NCT DREAM joked that Jeno and Jaemin are getting married. Renjun said it is a two-year contract marriage, and Jaemin said he had no idea.",
+   "show": "On a Weverse live, *NCT DREAM* joked that Jeno and Jaemin are getting married. Renjun said it is a two-year contract marriage, and Jaemin said he had no idea.",
    "queries": [
-    "Stray Kids Gayo Daejeon 2026 stage",
-    "i-dle Gayo Daejeon 2026 stage"
+    "NCT DREAM Jeno Jaemin fancam",
+    "엔시티 드림 제노 재민 직캠"
    ],
    "articles": [
-    "https://www.koreaherald.com/article/10979629"
+    "https://www.koreaboo.com/news/nct-dream-announces-two-members-getting-married/"
    ],
-   "group": "Stray Kids"
-  },
-  {
-   "key": "cravity",
-   "label": "CRAVITY",
-   "tag": "",
-   "score": 17,
-   "event": null,
-   "queue": "All 9 CRAVITY",
-   "say": "All nine CRAVITY members have renewed their contracts with Starship Entertainment.",
-   "show": "All nine *CRAVITY* members have renewed their contracts with Starship Entertainment.",
-   "queries": [
-    "CRAVITY Music Bank stage 2026",
-    "크래비티 직캠"
-   ],
-   "articles": [
-    "https://www.soompi.com/article/1900499wpp/all-9-cravity-members-renew-contracts-with-starship-entertainment"
-   ],
-   "group": "CRAVITY"
+   "group": "NCT DREAM"
   }
  ],
  "opener": {
-  "who": "Wonyoung",
-  "story": "wonyoung",
+  "who": "San",
+  "story": "san",
   "queries": [
-   "장원영 직캠 인기가요",
-   "Jang Wonyoung fancam Inkigayo"
+   "산 에이티즈 직캠 인기가요",
+   "ATEEZ San fancam Inkigayo"
   ]
  },
- "created": "2026-12-26T16:33-05:00"
+ "created": "2026-12-27T16:30-05:00"
 }
