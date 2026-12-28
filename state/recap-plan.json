@@ -1,147 +1,148 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "intro": {
   "say": "Today's K-pop updates. Six stories you need to know.",
-  "show": "Today's *K-pop* updates. Six stories you need to know."
+  "show": "Today's K-pop updates. Six stories you need to know."
  },
  "end": {
-  "say": "Follow for tomorrow's updates.",
-  "show": "Follow for tomorrow's *updates*."
+  "say": "Which story surprised you most? Tell us in the comments.",
+  "show": "Which story surprised you most? Tell us in the comments."
  },
  "stories": [
   {
-   "key": "nsign",
-   "label": "N.SSIGN",
+   "key": "ateez",
+   "label": "ATEEZ",
    "tag": "DRAMA",
-   "score": 17,
-   "event": null,
-   "queue": "n.SSign's 7 members file injunction",
-   "say": "All seven members of N Sign filed a court injunction to suspend their contracts with their agency, which says the contracts remain valid.",
-   "show": "All seven members of *n.SSign* filed a court injunction to suspend their contracts with their agency, which says the contracts remain valid.",
+   "say": "ATEEZ's agency K Q is going after false rumors. It filed criminal complaints over malicious posts, and says it will pursue people who spread them too, with zero tolerance and no settlements.",
+   "show": "ATEEZ's agency K Q is going after false rumors. It filed criminal complaints over malicious posts, and says it will pursue people who spread them too, with zero tolerance and no settlements.",
+   "score": 21,
    "queries": [
-    "엔싸인 가처분 전속계약",
-    "n.SSign fancam 직캠"
+    "ATEEZ 직캠 Music Bank",
+    "ATEEZ fancam Inkigayo",
+    "에이티즈 KQ 법적대응"
    ],
    "articles": [
-    "https://www.koreatimes.co.kr/entertainment/k-pop/20261227/cravity-re-signs-nssign-heads-to-court",
-    "https://www.allkpop.com/article/2026/12/seven-nssign-members-file-injunction-seeking-suspension-of-exclusive-contracts-with-agency",
-    "https://www.hellokpop.com/news/cravity-renews-contracts-with-starship-entertainment-as-n-ssign-files-injunction-against-n-ch-entertainment/"
+    "https://www.soompi.com/article/1900697wpp/ateezs-agency-announces-legal-action-against-false-rumors-and-malicious-posts"
    ],
-   "group": "n.SSign"
-  },
-  {
-   "key": "san",
-   "label": "ATEEZ SAN",
-   "tag": "RUMOR",
-   "score": 15,
    "event": null,
-   "queue": "ATEEZ San says dating rumors are not true",
-   "say": "Dating rumors are swirling around Ay-teez's San after netizens posted so-called proof of a Christmas meal. San told fans on Fromm they are not true, and KQ Entertainment says it will file criminal complaints over baseless rumors.",
-   "show": "Dating rumors are swirling around *ATEEZ's San* after netizens posted so-called proof of a Christmas meal. San told fans on Fromm they are not true, and KQ Entertainment says it will file criminal complaints over baseless rumors.",
-   "queries": [
-    "산 에이티즈 직캠",
-    "ATEEZ San fancam"
-   ],
-   "articles": [
-    "https://www.koreaboo.com/news/ateezs-san-directly-addresses-viral-dating-rumors-female-singer/",
-    "https://www.koreaboo.com/news/ateezs-san-embroiled-in-explosive-dating-rumors-as-proof-goes-viral/"
-   ],
+   "queue": "ATEEZ KQ Entertainment files",
    "group": "ATEEZ"
   },
   {
-   "key": "giselle",
-   "label": "AESPA GISELLE",
-   "tag": "DEBATE",
-   "score": 14,
-   "event": null,
-   "queue": "aespa Giselle IShowSpeed",
-   "say": "A livestream clip of aespa's Giselle with streamer IShowSpeed is dividing fans. Some accuse her of racism over her reaction, while others say she was simply shy around someone new.",
-   "show": "A livestream clip of *aespa's Giselle* with streamer IShowSpeed is dividing fans. Some accuse her of racism over her reaction, while others say she was simply shy around someone new.",
+   "key": "hybe-bang",
+   "label": "HYBE",
+   "tag": "DRAMA",
+   "say": "HYBE's chairman Bang Si-hyuk was questioned by prosecutors on Sunday over alleged fraud before the company's twenty twenty listing. He denies wrongdoing, and no charges have been announced.",
+   "show": "HYBE's chairman Bang Si-hyuk was questioned by prosecutors on Sunday over alleged fraud before the company's twenty twenty listing. He denies wrongdoing, and no charges have been announced.",
+   "score": 20,
    "queries": [
-    "Giselle IShowSpeed aespa",
-    "지젤 스피드 에스파"
+    "방시혁 검찰 조사",
+    "Bang Si-hyuk prosecutors questioned HYBE"
    ],
    "articles": [
-    "https://www.koreaboo.com/news/aespa-giselles-interaction-ishowspeed-met-racism-accusations/"
+    "https://www.koreatimes.co.kr/southkorea/law-crime/20261228/hybe-chairman-questioned-by-prosecutors-over-alleged-fraudulent-trading",
+    "https://www.koreaherald.com/article/10981679"
    ],
-   "group": "aespa"
+   "event": null,
+   "queue": "HYBE chairman Bang Si-hyuk questioned",
+   "post_id": "2026-12-28-bang-si-hyuk-questioned",
+   "group": "HYBE"
   },
   {
-   "key": "rami",
-   "label": "BABYMONSTER RAMI",
-   "tag": "DEBATE",
-   "score": 13,
-   "event": null,
-   "queue": "BABYMONSTER Rami absent from member update",
-   "say": "BABYMONSTER's Ahyeon posted photos for the group's thousand days, with a sticker of Rami's kiss mark on an old photo. Fans are divided over whether it shows Rami is still in the group or hints she is leaving.",
-   "show": "*BABYMONSTER's* Ahyeon posted photos for the group's thousand days, with a sticker of Rami's kiss mark on an old photo. Fans are divided over whether it shows Rami is still in the group or hints she is leaving.",
+   "key": "hybe-legal",
+   "label": "BTS LABEL",
+   "tag": "DRAMA",
+   "say": "Also today, HYBE's labels, including BTS's, said they will hold people who defame artists legally accountable, with no settlement or leniency, even if posts are deleted.",
+   "show": "Also today, HYBE's labels, including BTS's, said they will hold people who defame artists legally accountable, with no settlement or leniency, even if posts are deleted.",
+   "score": 17,
    "queries": [
-    "BABYMONSTER Rami Ahyeon 1000 days",
-    "베이비몬스터 라미 직캠"
+    "BTS 직캠 Music Bank",
+    "BTS fancam Inkigayo"
    ],
    "articles": [
-    "https://www.koreaboo.com/news/babymonster-member-excluding-rami-in-update-gains-attention/"
+    "https://www.soompi.com/article/1900800wpp/hybe-shares-updates-on-legal-action-for-malicious-acts-against-their-artists-2"
    ],
-   "group": "BABYMONSTER"
+   "event": null,
+   "queue": "HYBE labels Q4 legal action",
+   "post_id": "2026-12-28-hybe-q4-legal-update",
+   "group": "BTS"
   },
   {
-   "key": "sullyoon",
-   "label": "NMIXX SULLYOON",
+   "key": "bigbang",
+   "label": "BIGBANG",
    "tag": "",
-   "score": 15,
+   "say": "BIGBANG finished their Japan dome run, ten sold-out shows, reportedly with about four hundred eighty-five thousand fans.",
+   "show": "BIGBANG finished their Japan dome run, ten sold-out shows, reportedly with about four hundred eighty-five thousand fans.",
+   "score": 18,
+   "queries": [
+    "BIGBANG Tokyo Dome 2026 fancam",
+    "빅뱅 도쿄돔 직캠"
+   ],
+   "articles": [
+    "https://sports.khan.co.kr/en/article/202612161036007"
+   ],
+   "event": null,
+   "queue": "BIGBANG draws 485,000",
+   "group": "BIGBANG"
+  },
+  {
+   "key": "xtns",
+   "label": "SM",
+   "tag": "",
+   "say": "S M announced its new nine-member boy group X T N S will debut in January, the label's first new boy group in nearly three years.",
+   "show": "S M announced its new nine-member boy group X T N S will debut in January, the label's first new boy group in nearly three years.",
+   "score": 18,
+   "queries": [
+    "XTNS SM 신인 보이그룹",
+    "SM new boy group XTNS"
+   ],
+   "articles": [
+    "https://www.koreaherald.com/article/10941501"
+   ],
+   "event": null,
+   "queue": "SM Entertainment launches new 9-member",
+   "group": "SM Entertainment"
+  },
+  {
+   "key": "younghoon",
+   "label": "THE BOYZ",
+   "tag": "",
+   "say": "The Boyz's Younghoon told fans at their Seoul concert that he plans to enlist in the military in mid-February.",
+   "show": "The Boyz's Younghoon told fans at their Seoul concert that he plans to enlist in the military in mid-February.",
+   "score": 17,
+   "queries": [
+    "영훈 더보이즈 ZENERATION 직캠",
+    "THE BOYZ Younghoon ZENERATION III fancam"
+   ],
+   "articles": [
+    "https://sports.khan.co.kr/en/article/202611132030007"
+   ],
    "event": {
-    "date": "2026-12-27",
+    "date": "2026-12-24",
     "match": [
      [
-      "nmixx",
-      "엔믹스"
+      "younghoon",
+      "영훈"
      ],
      [
-      "taipei",
-      "타이베이",
-      "wonder",
-      "원더"
+      "boyz",
+      "더보이즈"
      ]
     ]
    },
-   "queue": "NMIXX Sullyoon sits out K-WONDER",
-   "say": "N-Mix's Sullyoon sat out the K-WONDER concert in Taipei. The agency said she was feeling unwell, and the group performed as five.",
-   "show": "*N-Mix's Sullyoon* sat out the K-WONDER concert in Taipei. The agency said she was feeling unwell, and the group performed as five.",
-   "queries": [
-    "NMIXX K-WONDER Taipei fancam",
-    "엔믹스 타이베이 직캠"
-   ],
-   "articles": [
-    "https://www.soompi.com/article/1900682wpp/nmixxs-sullyoon-sits-out-2026-k-wonder-concert-due-to-health"
-   ],
-   "group": "NMIXX"
-  },
-  {
-   "key": "nctdream",
-   "label": "NCT DREAM",
-   "tag": "",
-   "score": 13,
-   "event": null,
-   "queue": "NCT DREAM Jeno and Jaemin 'getting married'",
-   "say": "On a Weverse live, NCT DREAM joked that Jeno and Jaemin are getting married. Renjun said it is a two-year contract marriage, and Jaemin said he had no idea.",
-   "show": "On a Weverse live, *NCT DREAM* joked that Jeno and Jaemin are getting married. Renjun said it is a two-year contract marriage, and Jaemin said he had no idea.",
-   "queries": [
-    "NCT DREAM Jeno Jaemin fancam",
-    "엔시티 드림 제노 재민 직캠"
-   ],
-   "articles": [
-    "https://www.koreaboo.com/news/nct-dream-announces-two-members-getting-married/"
-   ],
-   "group": "NCT DREAM"
+   "queue": "THE BOYZ Younghoon announces"
   }
  ],
  "opener": {
-  "who": "San",
-  "story": "san",
+  "who": "ATEEZ",
+  "story": "ateez",
   "queries": [
-   "산 에이티즈 직캠 인기가요",
-   "ATEEZ San fancam Inkigayo"
+   "ATEEZ 직캠 Music Bank",
+   "ATEEZ fancam Inkigayo"
   ]
  },
- "created": "2026-12-27T16:30-05:00"
+ "skipped": {
+  "Bang Si-hyuk questioned by prosecutors over pre-IPO": "duplicate: same questioning, told once in the HYBE story"
+ },
+ "created": "2026-12-28T16:29-05:00"
 }
