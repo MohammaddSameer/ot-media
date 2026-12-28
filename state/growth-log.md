@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-28
+- **Top 3:** Daily news recap Reel (this week), reach 1131 (one video of several stories, far past everything else); Gallup Korea most beloved artists carousel (BTS back at No. 1), reach 1 (8 slides, official photo); CORTIS Seonghyeon knee injury carousel, reach 1 (receipts).
+- **Bottom 3:** MISAMO tour dates, reach 0, +2 follows; Stray Kids and i-dle on CNN New Year's Eve Live, reach 0; IVE MUFG Stadium Tokyo tour dates, reach 0, +1 follow. Routine tour and appearance announcements got no reach, though two of them did bring follows.
+- **Follows gained this week:** followers 40, down 1 since Dec 21 (41 to 40). Only a few posts have stats, so conclusions are weak.
+- **Competitors' best formats:** @kissmag.korea carousels with a human or seasonal hook (Kim Woo-bin genie Christmas card 44x, SHINee "Replay" Dec 25 anniversary 34x, K-pop Christmas red carpet outfit ideas 33x, V's New Year's Eve look 21x), plus brand ambassador teasers (PUMA APAC 12x) and short big-name news (Wonwoo discharge 8.5x).
+- **Verdict on last week's change:** big-name surprise carousels did not break out (the carousels reached 0-1); the daily news recap Reel is still the only format with real reach (1131 vs a median of about 1).
+**Change to try this week:** write carousel covers as a warm human hook or a "what to wear / what it means for you" angle on a big name (like kissmag.korea's New Year's Eve outfit and anniversary posts), and skip routine tour-date and appearance announcements.
+
 ## 2026-12-21
 - **Top 3:** Daily news recap Reel (Dec 16: I-DLE, TWS, BTS), reach 512 (the only post past single digits); CUBE legal action over AI fake images of i-dle, reach 3 (agency statement); IVE Yujin and Wonyoung MAMA feud answer, reach 2 (fan debate).
 - **Bottom 3:** G-Dragon GiiiRIP cover story, reach 0 (video stills, no hook); BTS condolence for Jacky Liang, reach 0 (sensitive, low shareability); K-pop album sales 100M chart, reach 0 (chart, no angle).
