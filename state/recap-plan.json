@@ -1,8 +1,8 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "intro": {
-  "say": "Today's K-pop updates. Six stories you need to know.",
-  "show": "Today's K-pop updates. Six stories you need to know."
+  "say": "Today's K-pop updates. Five stories you need to know.",
+  "show": "Today's K-pop updates. Five stories you need to know."
  },
  "end": {
   "say": "Which story surprised you most? Tell us in the comments.",
@@ -10,139 +10,111 @@
  },
  "stories": [
   {
-   "key": "ateez",
-   "label": "ATEEZ",
+   "key": "skz",
+   "label": "STRAY KIDS",
    "tag": "DRAMA",
-   "say": "ATEEZ's agency K Q is going after false rumors. It filed criminal complaints over malicious posts, and says it will pursue people who spread them too, with zero tolerance and no settlements.",
-   "show": "ATEEZ's agency K Q is going after false rumors. It filed criminal complaints over malicious posts, and says it will pursue people who spread them too, with zero tolerance and no settlements.",
-   "score": 21,
+   "score": 19,
+   "post_id": "2026-12-29-stray-kids-supporters-repost",
+   "queue": "Stray Kids Supporters account",
+   "group": "Stray Kids",
+   "say": "Stray Kids' official supporters account reposted a fake post claiming Hyunjin was stepping away. J Y P apologized, says an outsider may have broken into the account, and plans legal action.",
+   "show": "Stray Kids' official supporters account reposted a fake post claiming Hyunjin was stepping away. J Y P apologized, says an outsider may have broken into the account, and plans legal action.",
    "queries": [
-    "ATEEZ 직캠 Music Bank",
-    "ATEEZ fancam Inkigayo",
-    "에이티즈 KQ 법적대응"
+    "스트레이 키즈 직캠 뮤직뱅크",
+    "Stray Kids fancam Inkigayo",
+    "스트레이키즈 현진 JYP 사과"
    ],
    "articles": [
-    "https://www.soompi.com/article/1900697wpp/ateezs-agency-announces-legal-action-against-false-rumors-and-malicious-posts"
+    "https://www.soompi.com/article/1901345wpp/jyp-apologizes-for-and-clarifies-stray-kids-supporters-account-incident"
    ],
-   "event": null,
-   "queue": "ATEEZ KQ Entertainment files",
-   "group": "ATEEZ"
+   "event": null
   },
   {
-   "key": "hybe-bang",
-   "label": "HYBE",
-   "tag": "DRAMA",
-   "say": "HYBE's chairman Bang Si-hyuk was questioned by prosecutors on Sunday over alleged fraud before the company's twenty twenty listing. He denies wrongdoing, and no charges have been announced.",
-   "show": "HYBE's chairman Bang Si-hyuk was questioned by prosecutors on Sunday over alleged fraud before the company's twenty twenty listing. He denies wrongdoing, and no charges have been announced.",
-   "score": 20,
-   "queries": [
-    "방시혁 검찰 조사",
-    "Bang Si-hyuk prosecutors questioned HYBE"
-   ],
-   "articles": [
-    "https://www.koreatimes.co.kr/southkorea/law-crime/20261228/hybe-chairman-questioned-by-prosecutors-over-alleged-fraudulent-trading",
-    "https://www.koreaherald.com/article/10981679"
-   ],
-   "event": null,
-   "queue": "HYBE chairman Bang Si-hyuk questioned",
-   "post_id": "2026-12-28-bang-si-hyuk-questioned",
-   "group": "HYBE"
-  },
-  {
-   "key": "hybe-legal",
-   "label": "BTS LABEL",
-   "tag": "DRAMA",
-   "say": "Also today, HYBE's labels, including BTS's, said they will hold people who defame artists legally accountable, with no settlement or leniency, even if posts are deleted.",
-   "show": "Also today, HYBE's labels, including BTS's, said they will hold people who defame artists legally accountable, with no settlement or leniency, even if posts are deleted.",
+   "key": "hwasa",
+   "label": "HWASA",
+   "tag": "RUMOR",
    "score": 17,
+   "post_id": "2026-12-29-hwasa-appearance-fee",
+   "queue": "Hwasa agency says Taiwan",
+   "group": "MAMAMOO",
+   "say": "A Taiwanese report claimed Hwasa was paid four hundred million won for thirty minutes at a company party. Her agency says it was about one hundred million, her usual overseas rate.",
+   "show": "A Taiwanese report claimed Hwasa was paid four hundred million won for thirty minutes at a company party. Her agency says it was about one hundred million, her usual overseas rate.",
    "queries": [
-    "BTS 직캠 Music Bank",
-    "BTS fancam Inkigayo"
+    "화사 직캠 굿바이",
+    "Hwasa Good Goodbye fancam",
+    "화사 대만 송년회 기가바이트"
    ],
    "articles": [
-    "https://www.soompi.com/article/1900800wpp/hybe-shares-updates-on-legal-action-for-malicious-acts-against-their-artists-2"
+    "https://www.newsen.com/news_view.php?uid=202612291643165710",
+    "https://www.koreaboo.com/news/popular-idol-agency-reveals-appearance-fee-unusual-move-viral-rumors/"
    ],
-   "event": null,
-   "queue": "HYBE labels Q4 legal action",
-   "post_id": "2026-12-28-hybe-q4-legal-update",
-   "group": "BTS"
+   "event": null
   },
   {
-   "key": "bigbang",
-   "label": "BIGBANG",
+   "key": "jungkook",
+   "label": "JUNGKOOK",
+   "tag": "RUMOR",
+   "score": 16,
+   "queue": "BTS Jungkook removes all piercings",
+   "group": "BTS",
+   "say": "Jungkook appeared on stage without any of his piercings, and netizens are speculating about why. Nothing is confirmed, and fans mostly say they love his bare-faced look.",
+   "show": "Jungkook appeared on stage without any of his piercings, and netizens are speculating about why. Nothing is confirmed, and fans mostly say they love his bare-faced look.",
+   "queries": [
+    "정국 피어싱 제거",
+    "Jungkook no piercings stage fancam",
+    "정국 직캠"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/bts-jungkook-without-piercings-speculation/"
+   ],
+   "event": null
+  },
+  {
+   "key": "jisoo",
+   "label": "JISOO",
    "tag": "",
-   "say": "BIGBANG finished their Japan dome run, ten sold-out shows, reportedly with about four hundred eighty-five thousand fans.",
-   "show": "BIGBANG finished their Japan dome run, ten sold-out shows, reportedly with about four hundred eighty-five thousand fans.",
    "score": 18,
+   "queue": "Jisoo hosts SBS Gayo Daejeon",
+   "group": "BLACKPINK",
+   "say": "Jisoo hosted day two of the S B S Gayo Daejeon on Christmas night, and two of her looks came from Vietnamese designer Le Thanh Hoa.",
+   "show": "Jisoo hosted day two of the SBS Gayo Daejeon on Christmas night, and two of her looks came from Vietnamese designer Le Thanh Hoa.",
    "queries": [
-    "BIGBANG Tokyo Dome 2026 fancam",
-    "빅뱅 도쿄돔 직캠"
+    "지수 가요대전 MC",
+    "Jisoo SBS Gayo Daejeon host",
+    "블랙핑크 지수 직캠"
    ],
    "articles": [
-    "https://sports.khan.co.kr/en/article/202612161036007"
+    "https://www.instagram.com/p/DhhmSx4k1FZ/"
    ],
-   "event": null,
-   "queue": "BIGBANG draws 485,000",
-   "group": "BIGBANG"
+   "event": null
   },
   {
-   "key": "xtns",
-   "label": "SM",
+   "key": "hanlim",
+   "label": "HANLIM ARTS",
    "tag": "",
-   "say": "S M announced its new nine-member boy group X T N S will debut in January, the label's first new boy group in nearly three years.",
-   "show": "S M announced its new nine-member boy group X T N S will debut in January, the label's first new boy group in nearly three years.",
    "score": 18,
+   "queue": "Hanlim Arts High School graduation",
+   "group": "idntt",
+   "say": "Idols from idntt, tripleS, CLASS:y and more graduated from Hanlim Arts School today, and shared photos from their big day.",
+   "show": "Idols from idntt, tripleS, CLASS:y and more graduated from Hanlim Arts School today, and shared photos from their big day.",
    "queries": [
-    "XTNS SM 신인 보이그룹",
-    "SM new boy group XTNS"
+    "한림예고 졸업식 아이돌",
+    "Hanlim Arts School graduation idols"
    ],
    "articles": [
-    "https://www.koreaherald.com/article/10941501"
+    "https://www.soompi.com/article/1900990wpp/stars-graduate-from-hanlim-arts-school-4",
+    "https://www.koreaboo.com/news/idols-just-graduated-hanlim-arts-school/"
    ],
-   "event": null,
-   "queue": "SM Entertainment launches new 9-member",
-   "group": "SM Entertainment"
-  },
-  {
-   "key": "younghoon",
-   "label": "THE BOYZ",
-   "tag": "",
-   "say": "The Boyz's Younghoon told fans at their Seoul concert that he plans to enlist in the military in mid-February.",
-   "show": "The Boyz's Younghoon told fans at their Seoul concert that he plans to enlist in the military in mid-February.",
-   "score": 17,
-   "queries": [
-    "영훈 더보이즈 ZENERATION 직캠",
-    "THE BOYZ Younghoon ZENERATION III fancam"
-   ],
-   "articles": [
-    "https://sports.khan.co.kr/en/article/202611132030007"
-   ],
-   "event": {
-    "date": "2026-12-24",
-    "match": [
-     [
-      "younghoon",
-      "영훈"
-     ],
-     [
-      "boyz",
-      "더보이즈"
-     ]
-    ]
-   },
-   "queue": "THE BOYZ Younghoon announces"
+   "event": null
   }
  ],
  "opener": {
-  "who": "ATEEZ",
-  "story": "ateez",
+  "who": "Stray Kids",
+  "story": "skz",
   "queries": [
-   "ATEEZ 직캠 Music Bank",
-   "ATEEZ fancam Inkigayo"
+   "스트레이 키즈 직캠 뮤직뱅크",
+   "Stray Kids fancam Inkigayo"
   ]
  },
- "skipped": {
-  "Bang Si-hyuk questioned by prosecutors over pre-IPO": "duplicate: same questioning, told once in the HYBE story"
- },
- "created": "2026-12-28T16:29-05:00"
+ "created": "2026-12-29T16:29-05:00"
 }
