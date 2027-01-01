@@ -1,145 +1,98 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "intro": {
-  "say": "Today's K-pop updates. Six stories you need to know.",
-  "show": "Today's K-pop updates. Six stories you need to know."
+  "say": "Today's K-pop updates. Four stories you need to know.",
+  "show": "Today's K-pop updates. Four stories you need to know."
  },
  "end": {
-  "say": "That's the news. Follow for tomorrow's updates.",
-  "show": "That's the news. Follow for tomorrow's updates."
+  "say": "Which story surprised you most? Tell us in the comments.",
+  "show": "Which story surprised you most? Tell us in the comments."
  },
  "opener": {
-  "who": "Tzuyu",
-  "story": "tzuyu",
+  "who": "Wonyoung",
+  "story": "v-wonyoung",
   "queries": [
-   "쯔위 직캠 음악중심",
-   "TWICE Tzuyu fancam Music Bank",
-   "트와이스 쯔위 직캠 인기가요"
+   "장원영 직캠 인기가요",
+   "Jang Wonyoung IVE fancam Inkigayo 4K"
   ]
  },
  "stories": [
   {
-   "key": "tzuyu",
-   "label": "TZUYU",
-   "tag": "DRAMA",
-   "score": 19,
-   "queue": "TWICE Tzuyu moves personal management",
-   "say": "TWICE's Tzuyu says she is leaving J Y P after eleven years. In a handwritten Instagram letter she says she will keep doing group activities with TWICE while starting solo work. No new agency was named.",
-   "show": "TWICE's Tzuyu says she is leaving J Y P after eleven years. In a handwritten Instagram letter she says she will keep doing group activities with TWICE while starting solo work. No new agency was named.",
-   "queries": [
-    "Tzuyu TWICE leaves JYP letter",
-    "쯔위 JYP 떠난다 손편지",
-    "TWICE Tzuyu fancam"
-   ],
-   "articles": [
-    "https://themusicuniverse.com/twices-tzuyu-to-leave-jyp-entertainment/",
-    "https://yahoo.com/entertainment/celebrity/articles/twice-tzuyu-announces-departure-jyp-180323709.html"
-   ],
-   "event": null,
-   "group": "TWICE"
-  },
-  {
-   "key": "dispatch",
-   "label": "DISPATCH",
+   "key": "v-wonyoung",
+   "label": "V AND WONYOUNG",
    "tag": "RUMOR",
+   "say": "Fans are speculating that Dispatch's New Year couple is BTS's V and Eye-V's Jang Wonyoung. An anonymous post used the initials K T H and J W Y, and fans matched them to the two. Nothing is confirmed. Dispatch hasn't reported it, and neither side has commented.",
+   "show": "Fans are speculating that Dispatch's New Year couple is BTS's V and IVE's Jang Wonyoung. An anonymous post used the initials K T H and J W Y, and fans matched them to the two. Nothing is confirmed. Dispatch hasn't reported it, and neither side has commented.",
+   "queries": [
+    "V Jang Wonyoung Dispatch 2027",
+    "뷔 장원영 디스패치",
+    "BTS V IVE Wonyoung dating rumor"
+   ],
+   "articles": [
+    "https://kbizoom.com/dispatch-new-years-2027-dating-reveal-v-jang-won-young/",
+    "https://www.kpopstarz.com/articles/323797/20261231/dispatch-2027-new-year-dating-report-speculation.htm"
+   ],
+   "event": null,
+   "score": 17,
+   "queue": "BTS V and IVE Jang Wonyoung tipped",
+   "group": "IVE"
+  },
+  {
+   "key": "rain",
+   "label": "RAIN",
+   "tag": "DRAMA",
+   "say": "Rain played his Myanmar New Year's Eve show in Yangon despite calls to cancel. Critics said the organizer has ties to the military, and a U.N. expert urged him to reconsider. His agency says the show was booked months ago and it could not cancel over unverified claims. The organizer denies the ties.",
+   "show": "Rain played his Myanmar New Year's Eve show in Yangon despite calls to cancel. Critics said the organizer has ties to the military, and a U.N. expert urged him to reconsider. His agency says the show was booked months ago and it could not cancel over unverified claims. The organizer denies the ties.",
+   "queries": [
+    "Rain Myanmar concert Yangon",
+    "비 미얀마 콘서트",
+    "Rain Yangon New Year's Eve performance"
+   ],
+   "articles": [
+    "https://koreaherald.com/article/10985982",
+    "https://koreaherald.com/article/10984284"
+   ],
+   "event": null,
+   "score": 17,
+   "queue": "Rain responds to backlash",
+   "group": "Rain"
+  },
+  {
+   "key": "ryujin",
+   "label": "RYUJIN",
+   "tag": "",
+   "say": "ITZY's Ryujin was in a minor car accident. J Y P says she is going to the hospital for a checkup, and she will sit out today's Teen Cop promotions.",
+   "show": "ITZY's Ryujin was in a minor car accident. JYP says she is going to the hospital for a checkup, and she will sit out today's Teen Cop promotions.",
+   "queries": [
+    "ITZY Ryujin 류진 직캠 음악방송",
+    "ITZY Ryujin fancam"
+   ],
+   "articles": [
+    "https://www.soompi.com/latest"
+   ],
+   "event": null,
    "score": 16,
-   "queue": "Dispatch 2027 New Year's couple",
-   "say": "It's New Year's Day in Korea, so fans are speculating about which idol couple Dispatch will reveal this year. Guesses are flying, but nothing is confirmed, and Dispatch has skipped the tradition before.",
-   "show": "It's New Year's Day in Korea, so fans are speculating about which idol couple Dispatch will reveal this year. Guesses are flying, but nothing is confirmed, and Dispatch has skipped the tradition before.",
-   "queries": [
-    "Dispatch New Year couple reveal",
-    "디스패치 새해 커플 2027",
-    "디스패치 신년 열애"
-   ],
-   "articles": [
-    "https://www.allkpop.com/article/2025/01/history-of-dispatchs-new-years-day-dating-reveals",
-    "https://www.koreaboo.com/news/btss-jungkook-aespas-winter-dispatchs-new-years-couple-koreans-debate/"
-   ],
-   "event": null,
-   "group": ""
+   "post_id": "2027-01-01-ryujin-car-accident",
+   "group": "ITZY"
   },
   {
-   "key": "bts-tour",
-   "label": "BTS",
+   "key": "winter",
+   "label": "WINTER",
    "tag": "",
-   "score": 22,
-   "queue": "BTS Arirang tour 2026",
-   "say": "BTS wrapped their Arirang world tour with 4.83 million fans across thirty cities and seventy seven sold out shows, the company says.",
-   "show": "BTS wrapped their Arirang world tour with 4.83 million fans across thirty cities and seventy seven sold out shows, the company says.",
+   "say": "aespa's Winter spent her birthday giving back. her agency says she donated a total of 200 million won, including 100 million in the name of her fan club, MY.",
+   "show": "aespa's Winter spent her birthday giving back. her agency says she donated a total of 200 million won, including 100 million in the name of her fan club, MY.",
    "queries": [
-    "BTS Arirang tour finale",
-    "방탄소년단 아리랑 투어 마지막 공연",
-    "BTS Arirang tour fancam"
+    "aespa Winter 윈터 직캠 음악방송",
+    "aespa Winter fancam"
    ],
    "articles": [
     "https://www.soompi.com/latest"
    ],
    "event": null,
-   "group": "BTS",
-   "post_id": "2026-12-31-bts-arirang-tour-4-83m"
-  },
-  {
-   "key": "riize",
-   "label": "RIIZE",
-   "tag": "",
-   "score": 17,
-   "queue": "4 RIIZE members",
-   "say": "Four RIIZE members, Shotaro, Sungchan, Wonbin and Anton, launched their own personal Instagram accounts today.",
-   "show": "Four RIIZE members, Shotaro, Sungchan, Wonbin and Anton, launched their own personal Instagram accounts today.",
-   "queries": [
-    "RIIZE personal Instagram",
-    "라이즈 개인 인스타그램 개설",
-    "RIIZE fancam Music Bank"
-   ],
-   "articles": [
-    "https://www.soompi.com/article/1901973wpp/4-riize-members-launch-personal-instagram-accounts"
-   ],
-   "event": null,
-   "group": "RIIZE"
-  },
-  {
-   "key": "hll",
-   "label": "HYBE",
-   "tag": "",
-   "score": 17,
-   "queue": "HYBE preferred bidder for HLL",
-   "say": "HYBE has reportedly been picked as preferred bidder for J T B C's media arm, which owns magazines like Golden Disc, Baeksang and Elle Korea.",
-   "show": "HYBE has reportedly been picked as preferred bidder for J T B C's media arm, which owns magazines like Golden Disc, Baeksang and Elle Korea.",
-   "queries": [
-    "HYBE JoongAng HLL preferred bidder",
-    "하이브 중앙 매체 우선협상대상자",
-    "HYBE BTS fancam Music Bank"
-   ],
-   "articles": [
-    "https://www.soompi.com/latest"
-   ],
-   "event": null,
-   "group": "BTS"
-  },
-  {
-   "key": "nct-jaehyun",
-   "label": "NCT JAEHYUN",
-   "tag": "",
-   "score": 17,
-   "queue": "NCT Jaehyun first solo Asia tour",
-   "say": "NCT's Jaehyun announced his first solo tour in Asia, eleven shows, with a new album arriving January twenty fifth.",
-   "show": "NCT's Jaehyun announced his first solo tour in Asia, eleven shows, with a new album arriving January twenty fifth.",
-   "queries": [
-    "NCT Jaehyun solo tour",
-    "재현 솔로 콘서트 아시아",
-    "NCT Jaehyun fancam"
-   ],
-   "articles": [
-    "https://www.soompi.com/latest"
-   ],
-   "event": null,
-   "group": "NCT"
+   "score": 16,
+   "post_id": "2027-01-01-aespa-winter-birthday-donation",
+   "group": "aespa"
   }
  ],
- "skipped": {
-  "YG announces new boy group and girl group": "duplicate: in yesterday's recap and posted as a carousel today",
-  "Lisa shows off BAPE x LISA collab": "ad: brand collab promo",
-  "YG Entertainment announces two new groups": "duplicate: in yesterday's recap"
- },
- "created": "2026-12-31T16:28-05:00"
+ "created": "2027-01-01T16:28-05:00"
 }
