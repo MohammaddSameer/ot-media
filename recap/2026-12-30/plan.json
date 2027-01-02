@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-30",
+ "intro": {
+  "say": "Today's K-pop updates. Six stories you need to know.",
+  "show": "Today's K-pop updates. Six stories you need to know."
+ },
+ "end": {
+  "say": "That's the news. Follow for tomorrow's updates.",
+  "show": "That's the news. Follow for tomorrow's updates."
+ },
+ "opener": {
+  "who": "EXO",
+  "story": "exo-leave",
+  "queries": [
+   "EXO 직캠 뮤직뱅크",
+   "EXO Love Shot fancam Music Bank",
+   "엑소 무대 직캠 가요대전"
+  ]
+ },
+ "stories": [
+  {
+   "key": "exo-leave",
+   "label": "EXO",
+   "tag": "DRAMA",
+   "score": 23,
+   "post_id": "2026-12-30-exo-baekhyun-xiumin-chen-leave",
+   "queue": "SM Entertainment officially announces Chen",
+   "say": "S M confirmed Baekhyun, Shoo-min and Chen leave EXO on January eighth as contracts expire. Fans are split over whether leader Soo-ho deserves blame, while many blame the company.",
+   "show": "S M confirmed Baekhyun, Shoo-min and Chen leave EXO on January eighth as contracts expire. Fans are split over whether leader Soo-ho deserves blame, while many blame the company.",
+   "queries": [
+    "EXO Baekhyun Xiumin Chen leave EXO SM statement",
+    "엑소 첸백시 탈퇴 SM 공식입장",
+    "EXO Suho 수호 첸백시"
+   ],
+   "articles": [
+    "https://www.soompi.com/article/1901444wpp/sm-entertainment-officially-announces-chen-baekhyun-and-xiumins-departure-from-exo",
+    "https://www.koreaboo.com/news/exo-suho-takes-heat-actions-after-cbxs-departure-announcement/"
+   ],
+   "event": null,
+   "group": "EXO"
+  },
+  {
+   "key": "jin-airport",
+   "label": "BTS JIN",
+   "tag": "DRAMA",
+   "score": 19,
+   "queue": "Reporter asks BTS Jin personal question",
+   "say": "BTS fans are furious after a reporter at Incheon Airport asked Jin why he pulled down his shirt on stage. A fan requested the question. Jin looked confused, and fans say it crossed a line.",
+   "show": "BTS fans are furious after a reporter at Incheon Airport asked Jin why he pulled down his shirt on stage. A fan requested the question. Jin looked confused, and fans say it crossed a line.",
+   "queries": [
+    "BTS Jin Incheon airport arrival reporter",
+    "진 입국 인천공항 방탄소년단 디스패치",
+    "BTS Jin airport 직캠"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/reporter-bts-jin-personal-question-airport-sparks-backlash/"
+   ],
+   "event": null,
+   "group": "BTS"
+  },
+  {
+   "key": "jennie-building",
+   "label": "JENNIE",
+   "tag": "DEBATE",
+   "score": 18,
+   "queue": "BLACKPINK Jennie 25 billion KRW",
+   "say": "Jennie reportedly paid about twenty billion won cash for a Yongsan building. Netizens are arguing over whether celebrities earn too much compared to everyone else.",
+   "show": "Jennie reportedly paid about twenty billion won cash for a Yongsan building. Netizens are arguing over whether celebrities earn too much compared to everyone else.",
+   "queries": [
+    "Jennie Yongsan building purchase",
+    "제니 용산 건물 매입 현금",
+    "BLACKPINK Jennie fancam Inkigayo"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/blackpink-jennie-whopping-25-billion-krw-investment-triggers-heated-backlash/"
+   ],
+   "event": null,
+   "group": "BLACKPINK"
+  },
+  {
+   "key": "iu-kbs",
+   "label": "IU",
+   "tag": "",
+   "score": 20,
+   "post_id": "2026-12-30-iu-good-girl-recipe-kbs",
+   "queue": "IU title track Good Girl Recipe",
+   "say": "IU's title track Good Girl Recipe was ruled unfit for K B S broadcast over profanity. Her agency says the lyrics will be revised.",
+   "show": "IU's title track Good Girl Recipe was ruled unfit for K B S broadcast over profanity. Her agency says the lyrics will be revised.",
+   "queries": [
+    "IU Good Girl Recipe",
+    "아이유 굿걸레시피 KBS 방송불가",
+    "IU fancam Music Bank"
+   ],
+   "articles": [
+    "https://www.soompi.com/latest"
+   ],
+   "event": null,
+   "group": "IU"
+  },
+  {
+   "key": "v-birthday",
+   "label": "BTS V",
+   "tag": "",
+   "score": 20,
+   "queue": "BTS V turns 31",
+   "say": "BTS's V turned thirty-one and shared baby photos on Instagram, plus pictures in a birthday crown. Fans say he looked perfect from the start.",
+   "show": "BTS's V turned thirty-one and shared baby photos on Instagram, plus pictures in a birthday crown. Fans say he looked perfect from the start.",
+   "queries": [
+    "BTS V birthday baby photos Instagram",
+    "뷔 생일 아기 사진 인스타",
+    "BTS V fancam Music Bank"
+   ],
+   "articles": [
+    "https://www.koreaboo.com/news/bts-v-drops-baby-photos-celebrate-birthday/"
+   ],
+   "event": null,
+   "group": "BTS"
+  },
+  {
+   "key": "yg-new-groups",
+   "label": "YG",
+   "tag": "",
+   "score": 18,
+   "queue": "YG announces new boy group",
+   "say": "Y G officially announced a new boy group and girl group will debut in twenty twenty seven, a first for the company.",
+   "show": "Y G officially announced a new boy group and girl group will debut in twenty twenty seven, a first for the company.",
+   "queries": [
+    "YG NEXT MONSTER",
+    "YG 신인 보이그룹 걸그룹 2027",
+    "BABYMONSTER fancam Inkigayo"
+   ],
+   "articles": [
+    "https://www.soompi.com/article/1901436wpp/yg-announces-plans-to-debut-new-boy-group-and-girl-group-in-2027"
+   ],
+   "event": null,
+   "group": "BABYMONSTER"
+  }
+ ],
+ "skipped": {
+  "IU's new song fails KBS broadcast review": "duplicate: same story as the IU Good Girl Recipe row",
+  "BLACKPINK label opens two chances for da": "ad: label fan-club offer, no outlet or official page found"
+ },
+ "created": "2026-12-30T16:29-05:00"
+}

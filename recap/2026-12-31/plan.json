@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-31",
+ "intro": {
+  "say": "Today's K-pop updates. Six stories you need to know.",
+  "show": "Today's K-pop updates. Six stories you need to know."
+ },
+ "end": {
+  "say": "That's the news. Follow for tomorrow's updates.",
+  "show": "That's the news. Follow for tomorrow's updates."
+ },
+ "opener": {
+  "who": "Tzuyu",
+  "story": "tzuyu",
+  "queries": [
+   "쯔위 직캠 음악중심",
+   "TWICE Tzuyu fancam Music Bank",
+   "트와이스 쯔위 직캠 인기가요"
+  ]
+ },
+ "stories": [
+  {
+   "key": "tzuyu",
+   "label": "TZUYU",
+   "tag": "DRAMA",
+   "score": 19,
+   "queue": "TWICE Tzuyu moves personal management",
+   "say": "TWICE's Tzuyu says she is leaving J Y P after eleven years. In a handwritten Instagram letter she says she will keep doing group activities with TWICE while starting solo work. No new agency was named.",
+   "show": "TWICE's Tzuyu says she is leaving J Y P after eleven years. In a handwritten Instagram letter she says she will keep doing group activities with TWICE while starting solo work. No new agency was named.",
+   "queries": [
+    "Tzuyu TWICE leaves JYP letter",
+    "쯔위 JYP 떠난다 손편지",
+    "TWICE Tzuyu fancam"
+   ],
+   "articles": [
+    "https://themusicuniverse.com/twices-tzuyu-to-leave-jyp-entertainment/",
+    "https://yahoo.com/entertainment/celebrity/articles/twice-tzuyu-announces-departure-jyp-180323709.html"
+   ],
+   "event": null,
+   "group": "TWICE"
+  },
+  {
+   "key": "dispatch",
+   "label": "DISPATCH",
+   "tag": "RUMOR",
+   "score": 16,
+   "queue": "Dispatch 2027 New Year's couple",
+   "say": "It's New Year's Day in Korea, so fans are speculating about which idol couple Dispatch will reveal this year. Guesses are flying, but nothing is confirmed, and Dispatch has skipped the tradition before.",
+   "show": "It's New Year's Day in Korea, so fans are speculating about which idol couple Dispatch will reveal this year. Guesses are flying, but nothing is confirmed, and Dispatch has skipped the tradition before.",
+   "queries": [
+    "Dispatch New Year couple reveal",
+    "디스패치 새해 커플 2027",
+    "디스패치 신년 열애"
+   ],
+   "articles": [
+    "https://www.allkpop.com/article/2025/01/history-of-dispatchs-new-years-day-dating-reveals",
+    "https://www.koreaboo.com/news/btss-jungkook-aespas-winter-dispatchs-new-years-couple-koreans-debate/"
+   ],
+   "event": null,
+   "group": ""
+  },
+  {
+   "key": "bts-tour",
+   "label": "BTS",
+   "tag": "",
+   "score": 22,
+   "queue": "BTS Arirang tour 2026",
+   "say": "BTS wrapped their Arirang world tour with 4.83 million fans across thirty cities and seventy seven sold out shows, the company says.",
+   "show": "BTS wrapped their Arirang world tour with 4.83 million fans across thirty cities and seventy seven sold out shows, the company says.",
+   "queries": [
+    "BTS Arirang tour finale",
+    "방탄소년단 아리랑 투어 마지막 공연",
+    "BTS Arirang tour fancam"
+   ],
+   "articles": [
+    "https://www.soompi.com/latest"
+   ],
+   "event": null,
+   "group": "BTS",
+   "post_id": "2026-12-31-bts-arirang-tour-4-83m"
+  },
+  {
+   "key": "riize",
+   "label": "RIIZE",
+   "tag": "",
+   "score": 17,
+   "queue": "4 RIIZE members",
+   "say": "Four RIIZE members, Shotaro, Sungchan, Wonbin and Anton, launched their own personal Instagram accounts today.",
+   "show": "Four RIIZE members, Shotaro, Sungchan, Wonbin and Anton, launched their own personal Instagram accounts today.",
+   "queries": [
+    "RIIZE personal Instagram",
+    "라이즈 개인 인스타그램 개설",
+    "RIIZE fancam Music Bank"
+   ],
+   "articles": [
+    "https://www.soompi.com/article/1901973wpp/4-riize-members-launch-personal-instagram-accounts"
+   ],
+   "event": null,
+   "group": "RIIZE"
+  },
+  {
+   "key": "hll",
+   "label": "HYBE",
+   "tag": "",
+   "score": 17,
+   "queue": "HYBE preferred bidder for HLL",
+   "say": "HYBE has reportedly been picked as preferred bidder for J T B C's media arm, which owns magazines like Golden Disc, Baeksang and Elle Korea.",
+   "show": "HYBE has reportedly been picked as preferred bidder for J T B C's media arm, which owns magazines like Golden Disc, Baeksang and Elle Korea.",
+   "queries": [
+    "HYBE JoongAng HLL preferred bidder",
+    "하이브 중앙 매체 우선협상대상자",
+    "HYBE BTS fancam Music Bank"
+   ],
+   "articles": [
+    "https://www.soompi.com/latest"
+   ],
+   "event": null,
+   "group": "BTS"
+  },
+  {
+   "key": "nct-jaehyun",
+   "label": "NCT JAEHYUN",
+   "tag": "",
+   "score": 17,
+   "queue": "NCT Jaehyun first solo Asia tour",
+   "say": "NCT's Jaehyun announced his first solo tour in Asia, eleven shows, with a new album arriving January twenty fifth.",
+   "show": "NCT's Jaehyun announced his first solo tour in Asia, eleven shows, with a new album arriving January twenty fifth.",
+   "queries": [
+    "NCT Jaehyun solo tour",
+    "재현 솔로 콘서트 아시아",
+    "NCT Jaehyun fancam"
+   ],
+   "articles": [
+    "https://www.soompi.com/latest"
+   ],
+   "event": null,
+   "group": "NCT"
+  }
+ ],
+ "skipped": {
+  "YG announces new boy group and girl group": "duplicate: in yesterday's recap and posted as a carousel today",
+  "Lisa shows off BAPE x LISA collab": "ad: brand collab promo",
+  "YG Entertainment announces two new groups": "duplicate: in yesterday's recap"
+ },
+ "created": "2026-12-31T16:28-05:00"
+}
